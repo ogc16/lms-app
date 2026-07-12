@@ -15,7 +15,316 @@ export const webAppDevCourse = {
           id: 'web_intro_lesson',
           title: 'The Internet and Networks',
           content: 'Key Takeaways:\n• The Internet is a global interconnection of computer networks — a heterogeneous "network of networks"\n• Networks facilitate communication and resource sharing\n• Types: LAN, MAN, WAN, plus PAN, CAN, VPN, GAN\n• Topologies: bus, star, ring, mesh — different trade-offs\n• The OSI reference model (7 layers) is fundamental\n• The Internet evolved from a small room to global infrastructure\n\nDefinitions:\nThe Internet: A network of computers. A heterogeneous network comprising WANs, cellular networks, fiber, and satellite.\nNetwork: Groups of computers interconnected via physical or non-physical medium to communicate and share resources.\n\nBenefits:\n1. Fast seamless communication\n2. Global resource sharing\n3. Cheaper than telephony/fax\n4. Global reach',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The Internet and Networks"?',
+              options: [
+                'Understanding the core concepts of The Internet and Networks',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The Internet and Networks?',
+              options: [
+                'The Internet is a global interconnection of computer networks — a h...',
+                'The Internet and Networks is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The Internet and Networks?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The Internet and Networks, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The Internet and Networks?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The Internet and Networks is accurate?',
+              options: [
+                'Networks facilitate communication and resource sharing',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The Internet and Networks relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The Internet and Networks?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The Internet and Networks, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The Internet and Networks, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The Internet and Networks"?',
+              options: [
+                'Understanding the core concepts of The Internet and Networks',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The Internet and Networks?',
+              options: [
+                'The Internet is a global interconnection of computer networks — a h...',
+                'The Internet and Networks is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The Internet and Networks?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The Internet and Networks, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The Internet and Networks?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The Internet and Networks is accurate?',
+              options: [
+                'Networks facilitate communication and resource sharing',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The Internet and Networks relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The Internet and Networks?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The Internet and Networks, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The Internet and Networks, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Web Application Development 1"?',
+              options: [
+                'Understanding the core concepts of Web Application Development 1',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Web Application Development 1?',
+              options: [
+                'The Internet is a global interconnection of computer networks — a h...',
+                'Web Application Development 1 is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Web Application Development 1?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Web Application Development 1, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Web Application Development 1?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Web Application Development 1 is accurate?',
+              options: [
+                'Networks facilitate communication and resource sharing',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Web Application Development 1 relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Web Application Development 1?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Web Application Development 1, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Web Application Development 1, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -39,7 +348,213 @@ export const webAppDevCourse = {
           id: 'web_architecture_lesson',
           title: 'Internet Architecture',
           content: 'Key Takeaways:\n• Every device has a unique IP address (0–255 per octet)\n• TCP/IP protocol stack: Application, Transport, Internet, Hardware\n• TCP = reliable delivery via port numbers; IP = addressing/routing\n• ping uses ICMP to test connectivity\n• The Internet is a packet-switching network\n\nTCP/IP Stack:\nApplication — HTTP, FTP, SMTP\nTransport (TCP) — Port numbers\nInternet (IP) — IP addressing\nHardware — Network signals\n\nIP Allocation:\nISP assigns temporary IP. DHCP provides dynamic assignment on LANs.',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Internet Architecture"?',
+              options: [
+                'Understanding the core concepts of Internet Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Internet Architecture?',
+              options: [
+                'Every device has a unique IP address (0–255 per octet)',
+                'Internet Architecture is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Internet Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Internet Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Internet Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Internet Architecture is accurate?',
+              options: [
+                'TCP/IP protocol stack: Application, Transport, Internet, Hardware',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Internet Architecture relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Internet Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Internet Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Internet Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Internet Architecture"?',
+              options: [
+                'Understanding the core concepts of Internet Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Internet Architecture?',
+              options: [
+                'Every device has a unique IP address (0–255 per octet)',
+                'Internet Architecture is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Internet Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Internet Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Internet Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Internet Architecture is accurate?',
+              options: [
+                'TCP/IP protocol stack: Application, Transport, Internet, Hardware',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Internet Architecture relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Internet Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Internet Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Internet Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -63,7 +578,213 @@ export const webAppDevCourse = {
           id: 'web_distributed_lesson',
           title: 'Distributed Web Technologies',
           content: 'Key Takeaways:\n• Distributed system: Autonomous elements interconnected by a network\n• Cloud computing is a modern evolution\n• What gets distributed: processing logic, functions, data, control, OS\n• Clients request; servers provide\n\nDistributed vs Centralized:\nDistributed — Multiple autonomous components, multiple points of control, concurrent processes\nCentralized — One component, single point of control, single process',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Distributed Web Technologies"?',
+              options: [
+                'Understanding the core concepts of Distributed Web Technologies',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Distributed Web Technologies?',
+              options: [
+                'Distributed system: Autonomous elements interconnected by a network',
+                'Distributed Web Technologies is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Distributed Web Technologies?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Distributed Web Technologies, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Distributed Web Technologies?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Distributed Web Technologies is accurate?',
+              options: [
+                'Cloud computing is a modern evolution',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Distributed Web Technologies relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Distributed Web Technologies?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Distributed Web Technologies, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Distributed Web Technologies, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Distributed Web Technologies"?',
+              options: [
+                'Understanding the core concepts of Distributed Web Technologies',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Distributed Web Technologies?',
+              options: [
+                'Distributed system: Autonomous elements interconnected by a network',
+                'Distributed Web Technologies is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Distributed Web Technologies?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Distributed Web Technologies, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Distributed Web Technologies?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Distributed Web Technologies is accurate?',
+              options: [
+                'Cloud computing is a modern evolution',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Distributed Web Technologies relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Distributed Web Technologies?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Distributed Web Technologies, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Distributed Web Technologies, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -87,7 +808,213 @@ export const webAppDevCourse = {
           id: 'web_dns_lesson',
           title: 'The DNS',
           content: 'Key Takeaways:\n• DNS translates domain names → IP addresses\n• Hierarchical distributed database — no single server stores all names\n• Domain names must be registered\n• Types: A, CNAME, MX, NS\n\nDNS Resolution:\n1. Query recursive resolver\n2. Query root → TLD → authoritative server\n3. Return IP address',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The DNS"?',
+              options: [
+                'Understanding the core concepts of The DNS',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The DNS?',
+              options: [
+                'DNS translates domain names → IP addresses',
+                'The DNS is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The DNS?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The DNS, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The DNS?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The DNS is accurate?',
+              options: [
+                'Hierarchical distributed database — no single server stores all names',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The DNS relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The DNS?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The DNS, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The DNS, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The DNS"?',
+              options: [
+                'Understanding the core concepts of The DNS',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The DNS?',
+              options: [
+                'DNS translates domain names → IP addresses',
+                'The DNS is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The DNS?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The DNS, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The DNS?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The DNS is accurate?',
+              options: [
+                'Hierarchical distributed database — no single server stores all names',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The DNS relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The DNS?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The DNS, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The DNS, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -111,7 +1038,213 @@ export const webAppDevCourse = {
           id: 'web_hosting_lesson',
           title: 'Web Hosting',
           content: 'Key Takeaways:\n• A host stores shared information; not all nodes are hosts\n• Web servers deliver pages via HTTP\n• Options: shared, dedicated, VPS, cloud, self-hosting\n\nHow the WWW Works:\n1. Pages stored on web servers\n2. Clients use browsers to request via HTTP\n3. Server returns the page',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Web Hosting"?',
+              options: [
+                'Understanding the core concepts of Web Hosting',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Web Hosting?',
+              options: [
+                'A host stores shared information; not all nodes are hosts',
+                'Web Hosting is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Web Hosting?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Web Hosting, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Web Hosting?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Web Hosting is accurate?',
+              options: [
+                'Web servers deliver pages via HTTP',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Web Hosting relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Web Hosting?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Web Hosting, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Web Hosting, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Web Hosting"?',
+              options: [
+                'Understanding the core concepts of Web Hosting',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Web Hosting?',
+              options: [
+                'A host stores shared information; not all nodes are hosts',
+                'Web Hosting is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Web Hosting?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Web Hosting, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Web Hosting?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Web Hosting is accurate?',
+              options: [
+                'Web servers deliver pages via HTTP',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Web Hosting relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Web Hosting?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Web Hosting, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Web Hosting, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -140,7 +1273,213 @@ export const webAppDevCourse = {
               title: 'Basic HTML Document Structure',
               code: '<!DOCTYPE html>\n<html>\n  <head>\n    <title>Page Title</title>\n  </head>\n  <body>\n    <h1>Heading</h1>\n    <p>Paragraph</p>\n  </body>\n</html>'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to HTML"?',
+              options: [
+                'Understanding the core concepts of Introduction to HTML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to HTML?',
+              options: [
+                'HTML = HyperText Markup Language',
+                'Introduction to HTML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to HTML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to HTML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to HTML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to HTML is accurate?',
+              options: [
+                'Basic structure: <html> > <head> + <body>',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to HTML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to HTML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to HTML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to HTML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to HTML"?',
+              options: [
+                'Understanding the core concepts of Introduction to HTML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to HTML?',
+              options: [
+                'HTML = HyperText Markup Language',
+                'Introduction to HTML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to HTML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to HTML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to HTML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to HTML is accurate?',
+              options: [
+                'Basic structure: <html> > <head> + <body>',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to HTML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to HTML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to HTML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to HTML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -164,7 +1503,213 @@ export const webAppDevCourse = {
           id: 'web_xhtml_lesson',
           title: 'XHTML',
           content: 'Key Takeaways:\n• Stricter HTML — lowercase, nested, closed tags\n• All tags must be closed (<br />)\n• Attribute values must be quoted\n• Created for browser compatibility\n\nRules: Lowercase tags, proper nesting (<p><b>text</b></p>), all tags closed, quoted attributes.',
-          codeExamples: []
+          codeExamples: [],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "XHTML"?',
+              options: [
+                'Understanding the core concepts of XHTML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in XHTML?',
+              options: [
+                'Stricter HTML — lowercase, nested, closed tags',
+                'XHTML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of XHTML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with XHTML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning XHTML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about XHTML is accurate?',
+              options: [
+                'All tags must be closed (<br />)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does XHTML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of XHTML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving XHTML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying XHTML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "XHTML"?',
+              options: [
+                'Understanding the core concepts of XHTML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in XHTML?',
+              options: [
+                'Stricter HTML — lowercase, nested, closed tags',
+                'XHTML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of XHTML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with XHTML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning XHTML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about XHTML is accurate?',
+              options: [
+                'All tags must be closed (<br />)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does XHTML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of XHTML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving XHTML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying XHTML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -193,7 +1738,213 @@ export const webAppDevCourse = {
               title: 'Simple XML Document',
               code: '<?xml version="1.0"?>\n<note>\n  <to>Tove</to>\n  <from>Jani</from>\n</note>'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "XML"?',
+              options: [
+                'Understanding the core concepts of XML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in XML?',
+              options: [
+                'Transports and stores data (not for display)',
+                'XML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of XML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with XML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning XML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about XML is accurate?',
+              options: [
+                'Tags are not predefined — you define them',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does XML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of XML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving XML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying XML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "XML"?',
+              options: [
+                'Understanding the core concepts of XML',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in XML?',
+              options: [
+                'Transports and stores data (not for display)',
+                'XML is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of XML?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with XML, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning XML?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about XML is accurate?',
+              options: [
+                'Tags are not predefined — you define them',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does XML relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of XML?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving XML, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying XML, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -222,7 +1973,213 @@ export const webAppDevCourse = {
               title: 'CSS Rule Syntax',
               code: 'h1 { text-align: center; color: blue; }'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to CSS"?',
+              options: [
+                'Understanding the core concepts of Introduction to CSS',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to CSS?',
+              options: [
+                'CSS controls presentation and layout',
+                'Introduction to CSS is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to CSS?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to CSS, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to CSS?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to CSS is accurate?',
+              options: [
+                'Methods: inline, internal (<style>), external (.css)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to CSS relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to CSS?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to CSS, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to CSS, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to CSS"?',
+              options: [
+                'Understanding the core concepts of Introduction to CSS',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to CSS?',
+              options: [
+                'CSS controls presentation and layout',
+                'Introduction to CSS is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to CSS?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to CSS, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to CSS?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to CSS is accurate?',
+              options: [
+                'Methods: inline, internal (<style>), external (.css)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to CSS relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to CSS?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to CSS, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to CSS, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [
@@ -251,7 +2208,213 @@ export const webAppDevCourse = {
               title: 'JavaScript in HTML',
               code: '<script>\n  var txt = "Welcome!";\n  document.write(txt.toUpperCase());\n</script>'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "JavaScript"?',
+              options: [
+                'Understanding the core concepts of JavaScript',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in JavaScript?',
+              options: [
+                'Client-side scripting language',
+                'JavaScript is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of JavaScript?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with JavaScript, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning JavaScript?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about JavaScript is accurate?',
+              options: [
+                'Object-Based (not fully OOP like Java)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does JavaScript relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of JavaScript?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving JavaScript, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying JavaScript, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "JavaScript"?',
+              options: [
+                'Understanding the core concepts of JavaScript',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in JavaScript?',
+              options: [
+                'Client-side scripting language',
+                'JavaScript is irrelevant to Web Application Development 1',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of JavaScript?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with JavaScript, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning JavaScript?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about JavaScript is accurate?',
+              options: [
+                'Object-Based (not fully OOP like Java)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does JavaScript relate to Web Application Development 1?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of JavaScript?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving JavaScript, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying JavaScript, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         }
       ],
       quiz: [

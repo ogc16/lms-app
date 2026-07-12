@@ -20,12 +20,216 @@ export const mobileComputingCourse = {
               title: 'Mobile Computing Elements',
               code: 'Mobile Computing = Mobile Communication (Network)\n                 + Mobile Hardware (Device)\n                 + Mobile Software (Applications)\n\nKey Trade-offs:\n  Mobility   vs  Performance\n  Portability  vs  Battery Life\n  Wireless     vs  Security'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Key Concepts"?',
+              options: [
+                'Understanding the core concepts of Key Concepts',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Key Concepts?',
+              options: [
+                'Mobility — users move freely while staying connected',
+                'Key Concepts is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Key Concepts?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Key Concepts, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Key Concepts?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Key Concepts is accurate?',
+              options: [
+                'Portability — devices are lightweight and battery-powered',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Key Concepts relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Key Concepts?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Key Concepts, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Key Concepts, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_intro_categories',
           title: 'Categories of Mobile Computing',
-          content: 'Mobile computing encompasses several categories based on device mobility and connectivity:\n\n• Fixed and wired — traditional desktop computing\n• Mobile and wired — laptops connected via Ethernet\n• Fixed and wireless — desktop with wireless connection\n• Mobile and wireless — smartphone, tablet, laptop with cellular/Wi-Fi\n\nApplications span emergency services, healthcare (telemedicine), navigation (GPS), e-commerce (mobile banking), education (e-learning), transportation (fleet management), and entertainment (streaming, gaming).'
+          content: 'Mobile computing encompasses several categories based on device mobility and connectivity:\n\n• Fixed and wired — traditional desktop computing\n• Mobile and wired — laptops connected via Ethernet\n• Fixed and wireless — desktop with wireless connection\n• Mobile and wireless — smartphone, tablet, laptop with cellular/Wi-Fi\n\nApplications span emergency services, healthcare (telemedicine), navigation (GPS), e-commerce (mobile banking), education (e-learning), transportation (fleet management), and entertainment (streaming, gaming).',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Categories of Mobile Computing"?',
+              options: [
+                'Understanding the core concepts of Categories of Mobile Computing',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Categories of Mobile Computing?',
+              options: [
+                'Fixed and wired — traditional desktop computing',
+                'Categories of Mobile Computing is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Categories of Mobile Computing?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Categories of Mobile Computing, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Categories of Mobile Computing?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Categories of Mobile Computing is accurate?',
+              options: [
+                'Mobile and wired — laptops connected via Ethernet',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Categories of Mobile Computing relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Categories of Mobile Computing?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Categories of Mobile Computing, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Categories of Mobile Computing, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -94,17 +298,323 @@ export const mobileComputingCourse = {
               title: 'Three-Tier Model',
               code: '+-------------------+  Presentation Tier (Mobile Device)\n|  UI / Client App  |  Handles display & input\n+-------------------+\n         |\n+-------------------+  Application Tier (Middleware)\n|  App Servers      |  Logic, transformation\n+-------------------+\n         |\n+-------------------+  Data Tier (Backend)\n|  Databases        |  Storage & enterprise systems\n+-------------------+'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Three-Tier Architecture"?',
+              options: [
+                'Understanding the core concepts of Three-Tier Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Three-Tier Architecture?',
+              options: [
+                'Presentation Tier (Client) — mobile device with user interface, han...',
+                'Three-Tier Architecture is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Three-Tier Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Three-Tier Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Three-Tier Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Three-Tier Architecture is accurate?',
+              options: [
+                'Application Tier (Middleware) — application servers, logic processi...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Three-Tier Architecture relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Three-Tier Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Three-Tier Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Three-Tier Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_arch_clients',
           title: 'Mobile Client Types',
-          content: 'Mobile clients vary based on where processing occurs:\n\n• Thin client — minimal processing; relies on server for computation (browser-based)\n• Thick client — significant local processing; app installed on device (native app)\n• Hybrid client — combines local and server processing (Progressive Web Apps)\n\nKey challenges include intermittent connectivity, varying bandwidth, device heterogeneity, and synchronization of data across multiple devices and the cloud.'
+          content: 'Mobile clients vary based on where processing occurs:\n\n• Thin client — minimal processing; relies on server for computation (browser-based)\n• Thick client — significant local processing; app installed on device (native app)\n• Hybrid client — combines local and server processing (Progressive Web Apps)\n\nKey challenges include intermittent connectivity, varying bandwidth, device heterogeneity, and synchronization of data across multiple devices and the cloud.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Mobile Client Types"?',
+              options: [
+                'Understanding the core concepts of Mobile Client Types',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Mobile Client Types?',
+              options: [
+                'Thin client — minimal processing; relies on server for computation ...',
+                'Mobile Client Types is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Mobile Client Types?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Mobile Client Types, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Mobile Client Types?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Mobile Client Types is accurate?',
+              options: [
+                'Thick client — significant local processing; app installed on devic...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Mobile Client Types relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Mobile Client Types?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Mobile Client Types, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Mobile Client Types, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_arch_middleware',
           title: 'Wireless Middleware',
-          content: 'Wireless middleware bridges mobile clients and backend systems. It handles:\n\n• Session management — maintaining state across intermittent connections\n• Data synchronization — reconciling local and server data\n• Compression — reducing data size for limited bandwidth\n• Protocol translation — converting between wireless and wired protocols\n• Offline support — caching and queueing for disconnected operation\n\nExamples include WAP gateway and mobile application servers.'
+          content: 'Wireless middleware bridges mobile clients and backend systems. It handles:\n\n• Session management — maintaining state across intermittent connections\n• Data synchronization — reconciling local and server data\n• Compression — reducing data size for limited bandwidth\n• Protocol translation — converting between wireless and wired protocols\n• Offline support — caching and queueing for disconnected operation\n\nExamples include WAP gateway and mobile application servers.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wireless Middleware"?',
+              options: [
+                'Understanding the core concepts of Wireless Middleware',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Wireless Middleware?',
+              options: [
+                'Session management — maintaining state across intermittent connections',
+                'Wireless Middleware is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wireless Middleware?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wireless Middleware, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wireless Middleware?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Wireless Middleware is accurate?',
+              options: [
+                'Data synchronization — reconciling local and server data',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wireless Middleware relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wireless Middleware?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wireless Middleware, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wireless Middleware, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -167,17 +677,323 @@ export const mobileComputingCourse = {
         {
           id: 'mc_wf_spectrum',
           title: 'Electromagnetic Spectrum for Wireless',
-          content: 'Wireless communication transfers information between devices without physical conductors. It uses electromagnetic waves — radio waves, microwaves, and infrared — to propagate signals through free space.\n\nElectromagnetic spectrum bands:\n\n• Radio waves (3 kHz – 300 MHz) — AM/FM radio, TV, cellular (penetrates buildings well)\n• Microwaves (300 MHz – 300 GHz) — Wi-Fi, Bluetooth, satellite, radar, 5G mmWave\n• Infrared (300 GHz – 400 THz) — remote controls, short-range line-of-sight'
+          content: 'Wireless communication transfers information between devices without physical conductors. It uses electromagnetic waves — radio waves, microwaves, and infrared — to propagate signals through free space.\n\nElectromagnetic spectrum bands:\n\n• Radio waves (3 kHz – 300 MHz) — AM/FM radio, TV, cellular (penetrates buildings well)\n• Microwaves (300 MHz – 300 GHz) — Wi-Fi, Bluetooth, satellite, radar, 5G mmWave\n• Infrared (300 GHz – 400 THz) — remote controls, short-range line-of-sight',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Electromagnetic Spectrum for Wireless"?',
+              options: [
+                'Understanding the core concepts of Electromagnetic Spectrum for Wireless',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Electromagnetic Spectrum for Wireless?',
+              options: [
+                'Radio waves (3 kHz – 300 MHz) — AM/FM radio, TV, cellular (penetrat...',
+                'Electromagnetic Spectrum for Wireless is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Electromagnetic Spectrum for Wireless?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Electromagnetic Spectrum for Wireless, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Electromagnetic Spectrum for Wireless?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Electromagnetic Spectrum for Wireless is accurate?',
+              options: [
+                'Microwaves (300 MHz – 300 GHz) — Wi-Fi, Bluetooth, satellite, radar...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Electromagnetic Spectrum for Wireless relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Electromagnetic Spectrum for Wireless?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Electromagnetic Spectrum for Wireless, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Electromagnetic Spectrum for Wireless, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_wf_propagation',
           title: 'Signal Propagation Phenomena',
-          content: 'Wireless signals are affected by several propagation phenomena:\n\n• Free-space path loss — signal attenuates with distance (proportional to d²)\n• Reflection — signal bounces off large surfaces (buildings, walls, ground)\n• Diffraction — signal bends around obstacles (edges of buildings, hills)\n• Scattering — signal disperses off rough surfaces or small objects\n• Multipath fading — multiple signal paths arrive at receiver with different phases, causing cancellation or reinforcement'
+          content: 'Wireless signals are affected by several propagation phenomena:\n\n• Free-space path loss — signal attenuates with distance (proportional to d²)\n• Reflection — signal bounces off large surfaces (buildings, walls, ground)\n• Diffraction — signal bends around obstacles (edges of buildings, hills)\n• Scattering — signal disperses off rough surfaces or small objects\n• Multipath fading — multiple signal paths arrive at receiver with different phases, causing cancellation or reinforcement',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Signal Propagation Phenomena"?',
+              options: [
+                'Understanding the core concepts of Signal Propagation Phenomena',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Signal Propagation Phenomena?',
+              options: [
+                'Free-space path loss — signal attenuates with distance (proportiona...',
+                'Signal Propagation Phenomena is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Signal Propagation Phenomena?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Signal Propagation Phenomena, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Signal Propagation Phenomena?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Signal Propagation Phenomena is accurate?',
+              options: [
+                'Reflection — signal bounces off large surfaces (buildings, walls, g...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Signal Propagation Phenomena relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Signal Propagation Phenomena?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Signal Propagation Phenomena, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Signal Propagation Phenomena, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_wf_modulation',
           title: 'Modulation Techniques',
-          content: 'Modulation encodes digital data onto analog carrier waves. Common schemes used in mobile networks:\n\n• GMSK (Gaussian Minimum Shift Keying) — used in GSM\n• QPSK / 16-QAM / 64-QAM / 256-QAM — used in 3G/4G/5G, higher QAM = more bits/symbol\n• OFDM (Orthogonal Frequency Division Multiplexing) — divides spectrum into orthogonal subcarriers, resistant to multipath fading'
+          content: 'Modulation encodes digital data onto analog carrier waves. Common schemes used in mobile networks:\n\n• GMSK (Gaussian Minimum Shift Keying) — used in GSM\n• QPSK / 16-QAM / 64-QAM / 256-QAM — used in 3G/4G/5G, higher QAM = more bits/symbol\n• OFDM (Orthogonal Frequency Division Multiplexing) — divides spectrum into orthogonal subcarriers, resistant to multipath fading',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Modulation Techniques"?',
+              options: [
+                'Understanding the core concepts of Modulation Techniques',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Modulation Techniques?',
+              options: [
+                'GMSK (Gaussian Minimum Shift Keying) — used in GSM',
+                'Modulation Techniques is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Modulation Techniques?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Modulation Techniques, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Modulation Techniques?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Modulation Techniques is accurate?',
+              options: [
+                'QPSK / 16-QAM / 64-QAM / 256-QAM — used in 3G/4G/5G, higher QAM = m...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Modulation Techniques relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Modulation Techniques?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Modulation Techniques, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Modulation Techniques, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -240,17 +1056,323 @@ export const mobileComputingCourse = {
         {
           id: 'mc_gsm_1g',
           title: '1G — First Generation (1980s)',
-          content: 'Cellular networks divide a geographic area into cells, each served by a Base Transceiver Station (BTS). The cellular concept, invented by Bell Labs in 1947, enables frequency reuse and massive capacity scaling.\n\n1G (First Generation) introduced in the 1980s:\n• Analog voice using FDMA (AMPS, TACS, NMT standards)\n• No encryption — vulnerable to eavesdropping\n• Low capacity, large phones, poor battery life'
+          content: 'Cellular networks divide a geographic area into cells, each served by a Base Transceiver Station (BTS). The cellular concept, invented by Bell Labs in 1947, enables frequency reuse and massive capacity scaling.\n\n1G (First Generation) introduced in the 1980s:\n• Analog voice using FDMA (AMPS, TACS, NMT standards)\n• No encryption — vulnerable to eavesdropping\n• Low capacity, large phones, poor battery life',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "1G — First Generation (1980s)"?',
+              options: [
+                'Understanding the core concepts of 1G — First Generation (1980s)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in 1G — First Generation (1980s)?',
+              options: [
+                'Analog voice using FDMA (AMPS, TACS, NMT standards)',
+                '1G — First Generation (1980s) is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of 1G — First Generation (1980s)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with 1G — First Generation (1980s), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning 1G — First Generation (1980s)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about 1G — First Generation (1980s) is accurate?',
+              options: [
+                'No encryption — vulnerable to eavesdropping',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does 1G — First Generation (1980s) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of 1G — First Generation (1980s)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving 1G — First Generation (1980s), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying 1G — First Generation (1980s), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_gsm_2g',
           title: '2G — Second Generation (1990s)',
-          content: '2G (Second Generation) introduced in the 1990s:\n• Digital voice using TDMA and CDMA\n• GSM (Global System for Mobile Communications) became the global standard\n• Introduced SMS (Short Message Service), SIM cards, and digital encryption (A5 algorithm)\n• Data rates: 9.6 – 14.4 kbps (circuit-switched)'
+          content: '2G (Second Generation) introduced in the 1990s:\n• Digital voice using TDMA and CDMA\n• GSM (Global System for Mobile Communications) became the global standard\n• Introduced SMS (Short Message Service), SIM cards, and digital encryption (A5 algorithm)\n• Data rates: 9.6 – 14.4 kbps (circuit-switched)',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "2G — Second Generation (1990s)"?',
+              options: [
+                'Understanding the core concepts of 2G — Second Generation (1990s)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in 2G — Second Generation (1990s)?',
+              options: [
+                'Digital voice using TDMA and CDMA',
+                '2G — Second Generation (1990s) is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of 2G — Second Generation (1990s)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with 2G — Second Generation (1990s), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning 2G — Second Generation (1990s)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about 2G — Second Generation (1990s) is accurate?',
+              options: [
+                'GSM (Global System for Mobile Communications) became the global sta...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does 2G — Second Generation (1990s) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of 2G — Second Generation (1990s)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving 2G — Second Generation (1990s), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying 2G — Second Generation (1990s), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_gsm_gprs_edge',
           title: '2.5G — GPRS & EDGE',
-          content: 'GPRS (General Packet Radio Service):\n• Packet-switched data, \"always on\", up to 114 kbps\n• Introduced packet data to GSM networks\n\nEDGE (Enhanced Data rates for GSM Evolution):\n• Up to 384 kbps using 8-PSK modulation\n• Triple the data rate of standard GSM'
+          content: 'GPRS (General Packet Radio Service):\n• Packet-switched data, \"always on\", up to 114 kbps\n• Introduced packet data to GSM networks\n\nEDGE (Enhanced Data rates for GSM Evolution):\n• Up to 384 kbps using 8-PSK modulation\n• Triple the data rate of standard GSM',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "2.5G — GPRS & EDGE"?',
+              options: [
+                'Understanding the core concepts of 2.5G — GPRS & EDGE',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in 2.5G — GPRS & EDGE?',
+              options: [
+                'Packet-switched data, "always on", up to 114 kbps',
+                '2.5G — GPRS & EDGE is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of 2.5G — GPRS & EDGE?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with 2.5G — GPRS & EDGE, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning 2.5G — GPRS & EDGE?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about 2.5G — GPRS & EDGE is accurate?',
+              options: [
+                'Introduced packet data to GSM networks',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does 2.5G — GPRS & EDGE relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of 2.5G — GPRS & EDGE?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving 2.5G — GPRS & EDGE, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying 2.5G — GPRS & EDGE, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_gsm_arch',
@@ -260,6 +1382,108 @@ export const mobileComputingCourse = {
             {
               title: 'GSM Architecture',
               code: 'MS (Mobile Station)\n  +-- ME (Mobile Equipment)\n  +-- SIM (Subscriber Identity Module)\n        |\nBSS (Base Station Subsystem)\n  +-- BTS (Base Transceiver Station)\n  +-- BSC (Base Station Controller)\n        |\nNSS (Network & Switching Subsystem)\n  +-- MSC (Mobile Switching Center)\n  +-- HLR (Home Location Register)\n  +-- VLR (Visitor Location Register)\n  +-- AuC (Authentication Center)\n  +-- EIR (Equipment Identity Register)'
+            }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "GSM Architecture"?',
+              options: [
+                'Understanding the core concepts of GSM Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in GSM Architecture?',
+              options: [
+                'Mobile Station (MS) — Mobile Equipment (ME) + Subscriber Identity M...',
+                'GSM Architecture is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of GSM Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with GSM Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning GSM Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about GSM Architecture is accurate?',
+              options: [
+                'Base Station Subsystem (BSS) — BTS (radio transceivers) + BSC (Base...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does GSM Architecture relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of GSM Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving GSM Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying GSM Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
             }
           ]
         }
@@ -324,12 +1548,216 @@ export const mobileComputingCourse = {
         {
           id: 'mc_umts_features',
           title: 'UMTS Key Features',
-          content: '3G networks, based on IMT-2000 standard, brought high-speed data and multimedia services to mobile devices. The dominant 3G technology is UMTS (Universal Mobile Telecommunications System).\n\nKey features:\n• Data rates: up to 2 Mbps (stationary), 384 kbps (moving), 144 kbps (high-speed)\n• Uses WCDMA (Wideband Code Division Multiple Access) air interface\n• Circuit-switched for voice, packet-switched for data\n• Supports video calls, mobile TV, and high-speed internet'
+          content: '3G networks, based on IMT-2000 standard, brought high-speed data and multimedia services to mobile devices. The dominant 3G technology is UMTS (Universal Mobile Telecommunications System).\n\nKey features:\n• Data rates: up to 2 Mbps (stationary), 384 kbps (moving), 144 kbps (high-speed)\n• Uses WCDMA (Wideband Code Division Multiple Access) air interface\n• Circuit-switched for voice, packet-switched for data\n• Supports video calls, mobile TV, and high-speed internet',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "UMTS Key Features"?',
+              options: [
+                'Understanding the core concepts of UMTS Key Features',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in UMTS Key Features?',
+              options: [
+                'Data rates: up to 2 Mbps (stationary), 384 kbps (moving), 144 kbps ...',
+                'UMTS Key Features is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of UMTS Key Features?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with UMTS Key Features, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning UMTS Key Features?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about UMTS Key Features is accurate?',
+              options: [
+                'Uses WCDMA (Wideband Code Division Multiple Access) air interface',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does UMTS Key Features relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of UMTS Key Features?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving UMTS Key Features, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying UMTS Key Features, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_umts_arch',
           title: 'UMTS Architecture',
-          content: 'UMTS network architecture consists of:\n\n• User Equipment (UE) — mobile device\n• UTRAN (UMTS Terrestrial Radio Access Network) — Node B (base station) + RNC (Radio Network Controller)\n• Core Network — evolved from GSM NSS; includes SGSN (Serving GPRS Support Node) and GGSN (Gateway GPRS Support Node) for packet data'
+          content: 'UMTS network architecture consists of:\n\n• User Equipment (UE) — mobile device\n• UTRAN (UMTS Terrestrial Radio Access Network) — Node B (base station) + RNC (Radio Network Controller)\n• Core Network — evolved from GSM NSS; includes SGSN (Serving GPRS Support Node) and GGSN (Gateway GPRS Support Node) for packet data',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "UMTS Architecture"?',
+              options: [
+                'Understanding the core concepts of UMTS Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in UMTS Architecture?',
+              options: [
+                'User Equipment (UE) — mobile device',
+                'UMTS Architecture is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of UMTS Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with UMTS Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning UMTS Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about UMTS Architecture is accurate?',
+              options: [
+                'UTRAN (UMTS Terrestrial Radio Access Network) — Node B (base statio...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does UMTS Architecture relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of UMTS Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving UMTS Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying UMTS Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_umts_hspa',
@@ -339,6 +1767,108 @@ export const mobileComputingCourse = {
             {
               title: '3G Evolution Timeline',
               code: '3GPP Release 99 (2000) -> UMTS / WCDMA\n                         -> 384 kbps - 2 Mbps\n\n3GPP Release 5 (2002)  -> HSDPA\n                         -> 14.4 Mbps downlink\n\n3GPP Release 6 (2004)  -> HSUPA\n                         -> 5.76 Mbps uplink\n\n3GPP Release 7 (2007)  -> HSPA+\n                         -> 42 Mbps (MIMO + 64-QAM)'
+            }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "HSPA Evolution"?',
+              options: [
+                'Understanding the core concepts of HSPA Evolution',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in HSPA Evolution?',
+              options: [
+                'HSDPA (High Speed Downlink Packet Access) — up to 14.4 Mbps downlink',
+                'HSPA Evolution is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of HSPA Evolution?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with HSPA Evolution, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning HSPA Evolution?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about HSPA Evolution is accurate?',
+              options: [
+                'HSUPA — up to 5.76 Mbps uplink',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does HSPA Evolution relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of HSPA Evolution?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving HSPA Evolution, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying HSPA Evolution, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
             }
           ]
         }
@@ -409,17 +1939,323 @@ export const mobileComputingCourse = {
               title: 'LTE vs 3G Comparison',
               code: 'Feature           | 3G (UMTS)        | 4G (LTE)\n------------------+------------------+------------------\nAir Interface     | WCDMA            | OFDMA/SC-FDMA\nSwitching         | Circuit + Packet | All-IP\nPeak Rate         | 2 Mbps           | 300 Mbps - 1 Gbps\nLatency           | ~100ms           | ~10-50ms\nMIMO              | No               | Yes (up to 8x8)\nCore Network      | SGSN/GGSN        | MME/S-GW/P-GW'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "LTE Key Features"?',
+              options: [
+                'Understanding the core concepts of LTE Key Features',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in LTE Key Features?',
+              options: [
+                'All-IP network — no circuit-switched component; voice over LTE (VoLTE)',
+                'LTE Key Features is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of LTE Key Features?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with LTE Key Features, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning LTE Key Features?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about LTE Key Features is accurate?',
+              options: [
+                'Uses OFDMA on downlink and SC-FDMA on uplink (better power efficiency)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does LTE Key Features relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of LTE Key Features?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving LTE Key Features, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying LTE Key Features, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_lte_arch',
           title: 'LTE Architecture (EPS)',
-          content: 'LTE uses the Evolved Packet System (EPS) architecture:\n\n• eNodeB — evolved Node B, combines BTS and BSC functions\n• MME (Mobility Management Entity) — signaling, authentication, mobility\n• S-GW (Serving Gateway) — user data routing and forwarding\n• P-GW (Packet Data Network Gateway) — connects to external IP networks\n• HSS (Home Subscriber Service) — evolved HLR'
+          content: 'LTE uses the Evolved Packet System (EPS) architecture:\n\n• eNodeB — evolved Node B, combines BTS and BSC functions\n• MME (Mobility Management Entity) — signaling, authentication, mobility\n• S-GW (Serving Gateway) — user data routing and forwarding\n• P-GW (Packet Data Network Gateway) — connects to external IP networks\n• HSS (Home Subscriber Service) — evolved HLR',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "LTE Architecture (EPS)"?',
+              options: [
+                'Understanding the core concepts of LTE Architecture (EPS)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in LTE Architecture (EPS)?',
+              options: [
+                'eNodeB — evolved Node B, combines BTS and BSC functions',
+                'LTE Architecture (EPS) is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of LTE Architecture (EPS)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with LTE Architecture (EPS), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning LTE Architecture (EPS)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about LTE Architecture (EPS) is accurate?',
+              options: [
+                'MME (Mobility Management Entity) — signaling, authentication, mobility',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does LTE Architecture (EPS) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of LTE Architecture (EPS)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving LTE Architecture (EPS), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying LTE Architecture (EPS), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_lte_wimax',
           title: 'WiMAX (IEEE 802.16)',
-          content: 'WiMAX (Worldwide Interoperability for Microwave Access) was developed as an alternative to LTE. It offered broadband wireless access over metropolitan areas (up to 50 km range). Mobile WiMAX (802.16e-2005) supported up to 100 Mbps. WiMAX lost the market to LTE and was largely phased out.'
+          content: 'WiMAX (Worldwide Interoperability for Microwave Access) was developed as an alternative to LTE. It offered broadband wireless access over metropolitan areas (up to 50 km range). Mobile WiMAX (802.16e-2005) supported up to 100 Mbps. WiMAX lost the market to LTE and was largely phased out.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "WiMAX (IEEE 802.16)"?',
+              options: [
+                'Understanding the core concepts of WiMAX (IEEE 802.16)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes WiMAX (IEEE 802.16)?',
+              options: [
+                'It covers important concepts in Mobile & Wireless Computing',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of WiMAX (IEEE 802.16)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with WiMAX (IEEE 802.16), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning WiMAX (IEEE 802.16)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about WiMAX (IEEE 802.16)?',
+              options: [
+                'It is an important topic in Mobile & Wireless Computing',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does WiMAX (IEEE 802.16) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of WiMAX (IEEE 802.16)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving WiMAX (IEEE 802.16), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying WiMAX (IEEE 802.16), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -482,12 +2318,216 @@ export const mobileComputingCourse = {
         {
           id: 'mc_5g_scenarios',
           title: '5G Usage Scenarios',
-          content: '5G (Fifth Generation) is designed for extreme performance and massive connectivity. 3GPP Release 15 defined the initial 5G NR (New Radio) standard, with Release 16 and 17 adding enhancements.\n\nThree primary usage scenarios:\n\n• eMBB (Enhanced Mobile Broadband) — high-speed internet, 4K/8K streaming, VR/AR\n• URLLC (Ultra-Reliable Low-Latency Communications) — autonomous vehicles, remote surgery, industrial automation\n• mMTC (Massive Machine-Type Communications) — IoT, smart cities, sensor networks'
+          content: '5G (Fifth Generation) is designed for extreme performance and massive connectivity. 3GPP Release 15 defined the initial 5G NR (New Radio) standard, with Release 16 and 17 adding enhancements.\n\nThree primary usage scenarios:\n\n• eMBB (Enhanced Mobile Broadband) — high-speed internet, 4K/8K streaming, VR/AR\n• URLLC (Ultra-Reliable Low-Latency Communications) — autonomous vehicles, remote surgery, industrial automation\n• mMTC (Massive Machine-Type Communications) — IoT, smart cities, sensor networks',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "5G Usage Scenarios"?',
+              options: [
+                'Understanding the core concepts of 5G Usage Scenarios',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in 5G Usage Scenarios?',
+              options: [
+                'eMBB (Enhanced Mobile Broadband) — high-speed internet, 4K/8K strea...',
+                '5G Usage Scenarios is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of 5G Usage Scenarios?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with 5G Usage Scenarios, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning 5G Usage Scenarios?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about 5G Usage Scenarios is accurate?',
+              options: [
+                'URLLC (Ultra-Reliable Low-Latency Communications) — autonomous vehi...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does 5G Usage Scenarios relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of 5G Usage Scenarios?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving 5G Usage Scenarios, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying 5G Usage Scenarios, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_5g_tech',
           title: 'Key 5G Technologies',
-          content: 'Key technologies enabling 5G:\n\n• mmWave (24–100 GHz) — large bandwidth but short range, needs beamforming\n• Beamforming — focuses signal directionally to a specific device\n• Network Slicing — multiple virtual networks on shared physical infrastructure\n• Massive MIMO — arrays of 64+, 128+, or 256 antenna elements\n• Small Cells — dense deployment of low-power base stations'
+          content: 'Key technologies enabling 5G:\n\n• mmWave (24–100 GHz) — large bandwidth but short range, needs beamforming\n• Beamforming — focuses signal directionally to a specific device\n• Network Slicing — multiple virtual networks on shared physical infrastructure\n• Massive MIMO — arrays of 64+, 128+, or 256 antenna elements\n• Small Cells — dense deployment of low-power base stations',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Key 5G Technologies"?',
+              options: [
+                'Understanding the core concepts of Key 5G Technologies',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Key 5G Technologies?',
+              options: [
+                'mmWave (24–100 GHz) — large bandwidth but short range, needs beamfo...',
+                'Key 5G Technologies is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Key 5G Technologies?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Key 5G Technologies, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Key 5G Technologies?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Key 5G Technologies is accurate?',
+              options: [
+                'Beamforming — focuses signal directionally to a specific device',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Key 5G Technologies relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Key 5G Technologies?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Key 5G Technologies, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Key 5G Technologies, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_5g_arch',
@@ -497,6 +2537,108 @@ export const mobileComputingCourse = {
             {
               title: '5G Requirements',
               code: 'eMBB: Enhanced Mobile Broadband\n  Peak rate: 20 Gbps downlink\n  Experienced rate: 100 Mbps\n\nURLLC: Ultra-Reliable Low-Latency\n  Latency: < 1 ms\n  Reliability: 99.9999%\n\nmMTC: Massive Machine-Type\n  Devices: 1 million / km²\n  Battery life: 10+ years'
+            }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "5G Architecture"?',
+              options: [
+                'Understanding the core concepts of 5G Architecture',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in 5G Architecture?',
+              options: [
+                '5G NR gNB — next-generation base station',
+                '5G Architecture is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of 5G Architecture?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with 5G Architecture, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning 5G Architecture?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about 5G Architecture is accurate?',
+              options: [
+                'Service-Based Architecture (SBA) — cloud-native core network functions',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does 5G Architecture relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of 5G Architecture?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving 5G Architecture, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying 5G Architecture, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
             }
           ]
         }
@@ -567,22 +2709,430 @@ export const mobileComputingCourse = {
               title: 'Wi-Fi Generations',
               code: 'Standard    | Band     | Speed      | MIMO | Year\n------------+----------+------------+------+------\n802.11a     | 5 GHz    | 54 Mbps    | No   | 1999\n802.11b     | 2.4 GHz  | 11 Mbps    | No   | 1999\n802.11g     | 2.4 GHz  | 54 Mbps    | No   | 2003\n802.11n (4) | 2.4/5 GHz| 600 Mbps   | Yes  | 2009\n802.11ac (5)| 5 GHz    | 3.5 Gbps   | Yes  | 2014\n802.11ax (6)| 2.4/5 GHz| 9.6 Gbps   | Yes  | 2019'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wireless LAN — IEEE 802.11 (Wi-Fi)"?',
+              options: [
+                'Understanding the core concepts of Wireless LAN — IEEE 802.11 (Wi-Fi)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Wireless LAN — IEEE 802.11 (Wi-Fi)?',
+              options: [
+                '11a — 5 GHz, OFDM, up to 54 Mbps',
+                'Wireless LAN — IEEE 802.11 (Wi-Fi) is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wireless LAN — IEEE 802.11 (Wi-Fi)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wireless LAN — IEEE 802.11 (Wi-Fi), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wireless LAN — IEEE 802.11 (Wi-Fi)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Wireless LAN — IEEE 802.11 (Wi-Fi) is accurate?',
+              options: [
+                '11b — 2.4 GHz, DSSS, up to 11 Mbps',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wireless LAN — IEEE 802.11 (Wi-Fi) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wireless LAN — IEEE 802.11 (Wi-Fi)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wireless LAN — IEEE 802.11 (Wi-Fi), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wireless LAN — IEEE 802.11 (Wi-Fi), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_wlan_mac',
           title: 'Wi-Fi MAC Protocol — CSMA/CA',
-          content: 'Carrier Sense Multiple Access with Collision Avoidance: before transmitting, a station senses the channel. If busy, it waits a random backoff period. RTS/CTS (Request to Send / Clear to Send) mechanism reduces hidden node collisions.'
+          content: 'Carrier Sense Multiple Access with Collision Avoidance: before transmitting, a station senses the channel. If busy, it waits a random backoff period. RTS/CTS (Request to Send / Clear to Send) mechanism reduces hidden node collisions.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wi-Fi MAC Protocol — CSMA/CA"?',
+              options: [
+                'Understanding the core concepts of Wi-Fi MAC Protocol — CSMA/CA',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Wi-Fi MAC Protocol — CSMA/CA?',
+              options: [
+                'It covers important concepts in Mobile & Wireless Computing',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wi-Fi MAC Protocol — CSMA/CA?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wi-Fi MAC Protocol — CSMA/CA, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wi-Fi MAC Protocol — CSMA/CA?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Wi-Fi MAC Protocol — CSMA/CA?',
+              options: [
+                'It is an important topic in Mobile & Wireless Computing',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wi-Fi MAC Protocol — CSMA/CA relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wi-Fi MAC Protocol — CSMA/CA?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wi-Fi MAC Protocol — CSMA/CA, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wi-Fi MAC Protocol — CSMA/CA, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_wlan_bt',
           title: 'Wireless PAN — Bluetooth (IEEE 802.15.1)',
-          content: 'Bluetooth operates in the 2.4 GHz ISM band using frequency-hopping spread spectrum (FHSS).\n\n• Piconet: up to 8 devices (1 master, 7 slaves)\n• Bluetooth 4.0 — introduced BLE (Bluetooth Low Energy) for IoT\n• Bluetooth 5.0 — 2 Mbps data rate, 240m range, mesh networking'
+          content: 'Bluetooth operates in the 2.4 GHz ISM band using frequency-hopping spread spectrum (FHSS).\n\n• Piconet: up to 8 devices (1 master, 7 slaves)\n• Bluetooth 4.0 — introduced BLE (Bluetooth Low Energy) for IoT\n• Bluetooth 5.0 — 2 Mbps data rate, 240m range, mesh networking',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wireless PAN — Bluetooth (IEEE 802.15.1)"?',
+              options: [
+                'Understanding the core concepts of Wireless PAN — Bluetooth (IEEE 802.15.1)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Wireless PAN — Bluetooth (IEEE 802.15.1)?',
+              options: [
+                'Piconet: up to 8 devices (1 master, 7 slaves)',
+                'Wireless PAN — Bluetooth (IEEE 802.15.1) is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wireless PAN — Bluetooth (IEEE 802.15.1)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wireless PAN — Bluetooth (IEEE 802.15.1), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wireless PAN — Bluetooth (IEEE 802.15.1)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Wireless PAN — Bluetooth (IEEE 802.15.1) is accurate?',
+              options: [
+                'Bluetooth 4.0 — introduced BLE (Bluetooth Low Energy) for IoT',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wireless PAN — Bluetooth (IEEE 802.15.1) relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wireless PAN — Bluetooth (IEEE 802.15.1)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wireless PAN — Bluetooth (IEEE 802.15.1), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wireless PAN — Bluetooth (IEEE 802.15.1), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_wlan_other',
           title: 'Other WPAN Technologies',
-          content: 'Additional short-range wireless technologies:\n\n• NFC (Near Field Communication) — ~4 cm range for contactless payments\n• ZigBee (802.15.4) — low data rate, low power, mesh topology for home automation\n• UWB (Ultra-Wideband) — high precision positioning, short-range high-speed data'
+          content: 'Additional short-range wireless technologies:\n\n• NFC (Near Field Communication) — ~4 cm range for contactless payments\n• ZigBee (802.15.4) — low data rate, low power, mesh topology for home automation\n• UWB (Ultra-Wideband) — high precision positioning, short-range high-speed data',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Other WPAN Technologies"?',
+              options: [
+                'Understanding the core concepts of Other WPAN Technologies',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Other WPAN Technologies?',
+              options: [
+                'NFC (Near Field Communication) — ~4 cm range for contactless payments',
+                'Other WPAN Technologies is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Other WPAN Technologies?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Other WPAN Technologies, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Other WPAN Technologies?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Other WPAN Technologies is accurate?',
+              options: [
+                'ZigBee (802.15.4) — low data rate, low power, mesh topology for hom...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Other WPAN Technologies relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Other WPAN Technologies?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Other WPAN Technologies, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Other WPAN Technologies, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -651,17 +3201,323 @@ export const mobileComputingCourse = {
               title: 'Mobile IP Architecture',
               code: 'Home Network                     Foreign Network\n+----------------+              +----------------+\n|  Home Agent    |              | Foreign Agent  |\n|  (HA)          |              |  (FA)          |\n+-------+--------+              +-------+--------+\n        |                               |\n        |  IP-in-IP Tunnel              |\n        +-------------------------------+\n        |                               |\n  +-----+-----+                 +-------+------+\n  |  Mobile    | ---- moves --> | Mobile Node  |\n  |  Node      |                | (new CoA)    |\n  | (home)     |                |              |\n  +-----------+                 +--------------+'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Mobile IP Entities"?',
+              options: [
+                'Understanding the core concepts of Mobile IP Entities',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Mobile IP Entities?',
+              options: [
+                'Home Agent (HA) — a router on the mobile node\'s home network that t...',
+                'Mobile IP Entities is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Mobile IP Entities?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Mobile IP Entities, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Mobile IP Entities?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Mobile IP Entities is accurate?',
+              options: [
+                'Foreign Agent (FA) — a router on the visited network that provides ...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Mobile IP Entities relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Mobile IP Entities?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Mobile IP Entities, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Mobile IP Entities, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_mip_operation',
           title: 'Mobile IP Operation',
-          content: 'The Mobile IP process consists of four steps:\n\n1. Agent Discovery — mobile node detects whether it is on home or foreign network via ICMP Router Advertisement messages\n2. Registration — on a foreign network, the mobile node registers its CoA with its Home Agent using UDP\n3. Tunneling — HA intercepts packets destined for the mobile node\'s home address and encapsulates them (IP-in-IP, GRE) to the CoA\n4. Delivery — FA decapsulates and forwards to the mobile node, or the mobile node acts as its own FA (co-located CoA)\n\nNote: Mobile IP handles macro-mobility (between networks). For micro-mobility within a network, protocols like Cellular IP, HAWAII, and Proxy Mobile IPv6 are more efficient.'
+          content: 'The Mobile IP process consists of four steps:\n\n1. Agent Discovery — mobile node detects whether it is on home or foreign network via ICMP Router Advertisement messages\n2. Registration — on a foreign network, the mobile node registers its CoA with its Home Agent using UDP\n3. Tunneling — HA intercepts packets destined for the mobile node\'s home address and encapsulates them (IP-in-IP, GRE) to the CoA\n4. Delivery — FA decapsulates and forwards to the mobile node, or the mobile node acts as its own FA (co-located CoA)\n\nNote: Mobile IP handles macro-mobility (between networks). For micro-mobility within a network, protocols like Cellular IP, HAWAII, and Proxy Mobile IPv6 are more efficient.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Mobile IP Operation"?',
+              options: [
+                'Understanding the core concepts of Mobile IP Operation',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Mobile IP Operation?',
+              options: [
+                'Agent Discovery — mobile node detects whether it is on home or fore...',
+                'Mobile IP Operation is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Mobile IP Operation?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Mobile IP Operation, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Mobile IP Operation?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Mobile IP Operation is accurate?',
+              options: [
+                'Registration — on a foreign network, the mobile node registers its ...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Mobile IP Operation relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Mobile IP Operation?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Mobile IP Operation, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Mobile IP Operation, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_mip_mgmt',
           title: 'Mobility Management in Cellular Networks',
-          content: 'Mobility management encompasses:\n\n• Location Management — HLR/VLR databases track subscriber location; location update and paging procedures\n• Handoff Management — maintaining active connection during cell changes; hard handoff (break-before-make) vs. soft handoff (make-before-break)\n• Handoff Types: intra-BSC, inter-BSC, inter-MSC for GSM; X2 and S1 handovers for LTE'
+          content: 'Mobility management encompasses:\n\n• Location Management — HLR/VLR databases track subscriber location; location update and paging procedures\n• Handoff Management — maintaining active connection during cell changes; hard handoff (break-before-make) vs. soft handoff (make-before-break)\n• Handoff Types: intra-BSC, inter-BSC, inter-MSC for GSM; X2 and S1 handovers for LTE',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Mobility Management in Cellular Networks"?',
+              options: [
+                'Understanding the core concepts of Mobility Management in Cellular Networks',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Mobility Management in Cellular Networks?',
+              options: [
+                'Location Management — HLR/VLR databases track subscriber location; ...',
+                'Mobility Management in Cellular Networks is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Mobility Management in Cellular Networks?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Mobility Management in Cellular Networks, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Mobility Management in Cellular Networks?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Mobility Management in Cellular Networks is accurate?',
+              options: [
+                'Handoff Management — maintaining active connection during cell chan...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Mobility Management in Cellular Networks relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Mobility Management in Cellular Networks?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Mobility Management in Cellular Networks, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Mobility Management in Cellular Networks, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [
@@ -724,7 +3580,109 @@ export const mobileComputingCourse = {
         {
           id: 'mc_sec_threats',
           title: 'Wireless Security Threats',
-          content: 'Wireless networks are inherently less secure than wired due to the broadcast nature of radio waves. Attacks can come from anywhere within range.\n\nCommon threats:\n\n• Eavesdropping — passive interception of radio signals using spectrum analyzers\n• Man-in-the-Middle (MitM) — attacker relays communication between two parties\n• Replay attack — capturing and retransmitting valid authentication packets\n• DoS/Jamming — overwhelming the channel with noise or traffic\n• Evil Twin / Rogue AP — fake access point mimicking a legitimate one'
+          content: 'Wireless networks are inherently less secure than wired due to the broadcast nature of radio waves. Attacks can come from anywhere within range.\n\nCommon threats:\n\n• Eavesdropping — passive interception of radio signals using spectrum analyzers\n• Man-in-the-Middle (MitM) — attacker relays communication between two parties\n• Replay attack — capturing and retransmitting valid authentication packets\n• DoS/Jamming — overwhelming the channel with noise or traffic\n• Evil Twin / Rogue AP — fake access point mimicking a legitimate one',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wireless Security Threats"?',
+              options: [
+                'Understanding the core concepts of Wireless Security Threats',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Wireless Security Threats?',
+              options: [
+                'Eavesdropping — passive interception of radio signals using spectru...',
+                'Wireless Security Threats is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wireless Security Threats?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wireless Security Threats, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wireless Security Threats?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Wireless Security Threats is accurate?',
+              options: [
+                'Man-in-the-Middle (MitM) — attacker relays communication between tw...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wireless Security Threats relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wireless Security Threats?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wireless Security Threats, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wireless Security Threats, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_sec_wifi',
@@ -735,17 +3693,323 @@ export const mobileComputingCourse = {
               title: 'Wi-Fi Security Evolution',
               code: 'Standard | Encryption | Status\n---------+------------+---------\nWEP      | RC4 (64/128-bit) | BROKEN - minutes to crack\nWPA      | TKIP/RC4         | VULNERABLE - improved but weak\nWPA2     | AES-CCMP          | SECURE - current minimum\nWPA3     | SAE/AES-GCM       | MOST SECURE - forward secrecy'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Wi-Fi Security Protocols"?',
+              options: [
+                'Understanding the core concepts of Wi-Fi Security Protocols',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Wi-Fi Security Protocols?',
+              options: [
+                'WEP — 64/128-bit RC4 encryption; broken in minutes (FMS attack)',
+                'Wi-Fi Security Protocols is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Wi-Fi Security Protocols?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Wi-Fi Security Protocols, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Wi-Fi Security Protocols?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Wi-Fi Security Protocols is accurate?',
+              options: [
+                'WPA — TKIP with Michael integrity check; improved but still vulnerable',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Wi-Fi Security Protocols relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Wi-Fi Security Protocols?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Wi-Fi Security Protocols, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Wi-Fi Security Protocols, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
         },
         {
           id: 'mc_sec_gsm',
           title: 'GSM Security',
-          content: 'GSM security mechanisms:\n\n• A3 algorithm — authentication (challenge-response using Ki on SIM)\n• A5/1, A5/2, A5/3 — stream ciphers for over-the-air encryption\n• A8 algorithm — generates session key (Kc) from Ki\n• Vulnerability: A5/1 can be cracked in minutes with rainbow tables'
+          content: 'GSM security mechanisms:\n\n• A3 algorithm — authentication (challenge-response using Ki on SIM)\n• A5/1, A5/2, A5/3 — stream ciphers for over-the-air encryption\n• A8 algorithm — generates session key (Kc) from Ki\n• Vulnerability: A5/1 can be cracked in minutes with rainbow tables',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "GSM Security"?',
+              options: [
+                'Understanding the core concepts of GSM Security',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in GSM Security?',
+              options: [
+                'A3 algorithm — authentication (challenge-response using Ki on SIM)',
+                'GSM Security is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of GSM Security?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with GSM Security, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning GSM Security?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about GSM Security is accurate?',
+              options: [
+                'A5/1, A5/2, A5/3 — stream ciphers for over-the-air encryption',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does GSM Security relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of GSM Security?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving GSM Security, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying GSM Security, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         },
         {
           id: 'mc_sec_pervasive',
           title: 'Pervasive (Ubiquitous) Computing',
-          content: 'Pervasive computing, coined by Mark Weiser (1991), envisions computing embedded into everyday objects and environments, invisible to the user.\n\nKey characteristics:\n\n• Invisibility — computers disappear into the background\n• Context awareness — systems sense and respond to environment\n• Ad-hoc networking — devices discover and communicate spontaneously\n• Smart environments — smart homes, smart cities, smart healthcare\n\nExample: A smart refrigerator that detects grocery depletion, checks inventory via RFID, and automatically places an online order — all without user intervention.'
+          content: 'Pervasive computing, coined by Mark Weiser (1991), envisions computing embedded into everyday objects and environments, invisible to the user.\n\nKey characteristics:\n\n• Invisibility — computers disappear into the background\n• Context awareness — systems sense and respond to environment\n• Ad-hoc networking — devices discover and communicate spontaneously\n• Smart environments — smart homes, smart cities, smart healthcare\n\nExample: A smart refrigerator that detects grocery depletion, checks inventory via RFID, and automatically places an online order — all without user intervention.',
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Pervasive (Ubiquitous) Computing"?',
+              options: [
+                'Understanding the core concepts of Pervasive (Ubiquitous) Computing',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Pervasive (Ubiquitous) Computing?',
+              options: [
+                'Invisibility — computers disappear into the background',
+                'Pervasive (Ubiquitous) Computing is irrelevant to Mobile & Wireless Computing',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Pervasive (Ubiquitous) Computing?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Pervasive (Ubiquitous) Computing, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Pervasive (Ubiquitous) Computing?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Pervasive (Ubiquitous) Computing is accurate?',
+              options: [
+                'Context awareness — systems sense and respond to environment',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Pervasive (Ubiquitous) Computing relate to Mobile & Wireless Computing?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Pervasive (Ubiquitous) Computing?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Pervasive (Ubiquitous) Computing, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Pervasive (Ubiquitous) Computing, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
         }
       ],
       quiz: [

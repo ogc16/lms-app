@@ -20,7 +20,316 @@ export const financialAccountingCourse = {
               title: 'Accounting Framework',
               code: 'IASB CONCEPTUAL FRAMEWORK\n\nObjective: Provide useful financial information\nfor economic decision-making\n       |\n       v\nQualitative Characteristics\n  |-- Fundamental\n  |     |-- Relevance (materiality)\n  |     |-- Faithful representation\n  |         (complete, neutral, free from error)\n  |\n  |-- Enhancing\n        |-- Comparability\n        |-- Verifiability\n        |-- Timeliness\n        |-- Understandability\n       |\n       v\nElements:\n  Assets, Liabilities, Equity\n  Income, Expenses\n       |\n       v\nRecognition & Measurement:\n  Historical cost, Fair value\n  Accrual basis, Going concern'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The Nature & Purpose of Financial Accounting"?',
+              options: [
+                'Understanding the core concepts of The Nature & Purpose of Financial Accounting',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The Nature & Purpose of Financial Accounting?',
+              options: [
+                'Financial Accounting: External users, historical, regulated, compan...',
+                'The Nature & Purpose of Financial Accounting is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The Nature & Purpose of Financial Accounting?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The Nature & Purpose of Financial Accounting, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The Nature & Purpose of Financial Accounting?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The Nature & Purpose of Financial Accounting is accurate?',
+              options: [
+                'Management Accounting: Internal users, forward-looking, flexible, s...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The Nature & Purpose of Financial Accounting relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The Nature & Purpose of Financial Accounting?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The Nature & Purpose of Financial Accounting, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The Nature & Purpose of Financial Accounting, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to Financial Accounting"?',
+              options: [
+                'Understanding the core concepts of Introduction to Financial Accounting',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to Financial Accounting?',
+              options: [
+                'Financial Accounting: External users, historical, regulated, compan...',
+                'Introduction to Financial Accounting is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to Financial Accounting?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to Financial Accounting, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to Financial Accounting?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to Financial Accounting is accurate?',
+              options: [
+                'Management Accounting: Internal users, forward-looking, flexible, s...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to Financial Accounting relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to Financial Accounting?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to Financial Accounting, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to Financial Accounting, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Financial Accounting (ACCA)"?',
+              options: [
+                'Understanding the core concepts of Financial Accounting (ACCA)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Financial Accounting (ACCA)?',
+              options: [
+                'Financial Accounting: External users, historical, regulated, compan...',
+                'Financial Accounting (ACCA) is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Financial Accounting (ACCA)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Financial Accounting (ACCA), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Financial Accounting (ACCA)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Financial Accounting (ACCA) is accurate?',
+              options: [
+                'Management Accounting: Internal users, forward-looking, flexible, s...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Financial Accounting (ACCA) relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Financial Accounting (ACCA)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Financial Accounting (ACCA), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Financial Accounting (ACCA), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_regulation',
@@ -31,7 +340,110 @@ export const financialAccountingCourse = {
               title: 'IFRS Hierarchy',
               code: 'IFRS HIERARCHY OF AUTHORITY:\n\nLevel 1: IFRS Standards & IFRIC Interpretations\nLevel 2: IASB Framework\nLevel 3: Industry practices (if consistent with above)\n\nKEY IFRS STANDARDS:\n\nIAS 1    - Presentation of Financial Statements\nIAS 2    - Inventories\nIAS 7    - Statement of Cash Flows\nIAS 8    - Accounting Policies, Changes in Estimates\nIAS 16   - Property, Plant & Equipment\nIAS 36   - Impairment of Assets\nIAS 37   - Provisions, Contingent Liabilities & Assets\nIAS 38   - Intangible Assets\nIFRS 9   - Financial Instruments\nIFRS 15  - Revenue from Contracts with Customers\nIFRS 16  - Leases\n\nACCA EXAM STRUCTURE:\nFA (Financial Accounting) - Foundations level\nFR (Financial Reporting) - Applied Skills\nSBR (Strategic Business Reporting) - Strategic Professional'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Regulatory Framework"?',
+              options: [
+                'Understanding the core concepts of Regulatory Framework',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Regulatory Framework?',
+              options: [
+                'IASB (International Accounting Standards Board) - sets IFRS',
+                'Regulatory Framework is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Regulatory Framework?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Regulatory Framework, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Regulatory Framework?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Regulatory Framework is accurate?',
+              options: [
+                'IFRS Foundation - oversees IASB',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Regulatory Framework relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Regulatory Framework?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Regulatory Framework, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Regulatory Framework, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -65,7 +477,213 @@ export const financialAccountingCourse = {
               title: 'Elements & Recognition',
               code: 'ASSET RECOGNITION TEST:\n1. Controlled by entity?\n2. Past event?\n3. Future economic benefits probable?\n4. Cost/value reliably measurable?\n\nExample: Purchase of equipment $50,000\n- Controlled? Yes\n- Past event? Yes (purchase)\n- Benefits probable? Yes (will use in production)\n- Measurable? Yes ($50,000)\n=> Recognize as asset\n\nLIABILITY RECOGNITION TEST:\n1. Present obligation?\n2. Past event?\n3. Outflow of resources probable?\n4. Amount reliably measurable?\n\nExample: Goods received but not paid\n- Obligation? Yes\n- Past event? Yes (goods received)\n- Outflow probable? Yes\n- Measurable? Yes (invoice amount)\n=> Recognize as liability'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Elements of Financial Statements"?',
+              options: [
+                'Understanding the core concepts of Elements of Financial Statements',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Elements of Financial Statements?',
+              options: [
+                'Asset: A resource controlled by the entity as a result of past even...',
+                'Elements of Financial Statements is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Elements of Financial Statements?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Elements of Financial Statements, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Elements of Financial Statements?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Elements of Financial Statements is accurate?',
+              options: [
+                'Liability: A present obligation arising from past events, the settl...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Elements of Financial Statements relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Elements of Financial Statements?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Elements of Financial Statements, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Elements of Financial Statements, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "The Accounting Framework"?',
+              options: [
+                'Understanding the core concepts of The Accounting Framework',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in The Accounting Framework?',
+              options: [
+                'Asset: A resource controlled by the entity as a result of past even...',
+                'The Accounting Framework is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of The Accounting Framework?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with The Accounting Framework, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning The Accounting Framework?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about The Accounting Framework is accurate?',
+              options: [
+                'Liability: A present obligation arising from past events, the settl...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does The Accounting Framework relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of The Accounting Framework?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving The Accounting Framework, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying The Accounting Framework, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_accrual',
@@ -76,7 +694,110 @@ export const financialAccountingCourse = {
               title: 'Accrual Adjustments',
               code: 'EXAMPLE: YEAR ENDED 31 DECEMBER 2024\n\n1. ACCRUED EXPENSES\nElectricity consumed in Dec: $1,200\nBilled in January 2025: $1,200\n\nAdjustment:\nDr: Electricity Expense    $1,200\nCr: Accrued Liabilities    $1,200\n\n2. PREPAID EXPENSES\nInsurance paid for Jan-Mar 2025: $3,000\n\nAdjustment:\nDr: Prepaid Insurance     $3,000\nCr: Insurance Expense      $3,000\n\n3. ACCRUED INCOME\nInterest earned but not yet received: $500\n\nAdjustment:\nDr: Accrued Income        $500\nCr: Interest Income        $500\n\n4. DEFERRED INCOME\nRent received for Jan 2025: $2,000\n\nAdjustment:\nDr: Rental Income         $2,000\nCr: Deferred Income        $2,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Accrual vs Cash Accounting"?',
+              options: [
+                'Understanding the core concepts of Accrual vs Cash Accounting',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Accrual vs Cash Accounting?',
+              options: [
+                'Revenue recognized when earned (not when cash received)',
+                'Accrual vs Cash Accounting is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Accrual vs Cash Accounting?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Accrual vs Cash Accounting, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Accrual vs Cash Accounting?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Accrual vs Cash Accounting is accurate?',
+              options: [
+                'Expenses recognized when incurred (not when paid)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Accrual vs Cash Accounting relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Accrual vs Cash Accounting?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Accrual vs Cash Accounting, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Accrual vs Cash Accounting, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -110,7 +831,213 @@ export const financialAccountingCourse = {
               title: 'Statement Structure',
               code: 'IAS 1 - MINIMUM LINE ITEMS\n\nSTATEMENT OF FINANCIAL POSITION:\n\nASSETS\nNon-current assets\n  Property, plant and equipment\n  Intangible assets\n  Investments\nCurrent assets\n  Inventories\n  Trade receivables\n  Cash and cash equivalents\n\nEQUITY & LIABILITIES\nEquity\n  Share capital\n  Retained earnings\n  Reserves\nNon-current liabilities\n  Long-term borrowings\nCurrent liabilities\n  Trade payables\n  Short-term borrowings\n\nSTATEMENT OF PROFIT OR LOSS:\nRevenue\nCost of sales\nGross profit\nDistribution costs\nAdministrative expenses\nFinance costs\nProfit before tax\nIncome tax expense\nProfit for the year'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Statement Structure under IAS 1"?',
+              options: [
+                'Understanding the core concepts of Statement Structure under IAS 1',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Statement Structure under IAS 1?',
+              options: [
+                'Statement of Financial Position (Balance Sheet)',
+                'Statement Structure under IAS 1 is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Statement Structure under IAS 1?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Statement Structure under IAS 1, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Statement Structure under IAS 1?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Statement Structure under IAS 1 is accurate?',
+              options: [
+                'Statement of Profit or Loss and Other Comprehensive Income',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Statement Structure under IAS 1 relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Statement Structure under IAS 1?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Statement Structure under IAS 1, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Statement Structure under IAS 1, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Preparation of Financial Statements"?',
+              options: [
+                'Understanding the core concepts of Preparation of Financial Statements',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Preparation of Financial Statements?',
+              options: [
+                'Statement of Financial Position (Balance Sheet)',
+                'Preparation of Financial Statements is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Preparation of Financial Statements?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Preparation of Financial Statements, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Preparation of Financial Statements?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Preparation of Financial Statements is accurate?',
+              options: [
+                'Statement of Profit or Loss and Other Comprehensive Income',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Preparation of Financial Statements relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Preparation of Financial Statements?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Preparation of Financial Statements, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Preparation of Financial Statements, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_fs_prep',
@@ -121,7 +1048,110 @@ export const financialAccountingCourse = {
               title: 'From Trial Balance to Financial Statements',
               code: 'TRIAL BALANCE EXTRACT\n\nAccount                     Debit    Credit\n------------------------------------------\nRevenue                               150,000\nPurchases                   80,000\nInventory (opening)         15,000\nSalaries                    25,000\nRent                        12,000\nDepreciation                 8,000\nEquipment                  100,000\nAccum. Depreciation                   20,000\nShare Capital                         50,000\nRetained Earnings                     30,000\nTrade Receivables           22,000\nTrade Payables                        12,000\nCash                        10,000\n------------------------------------------\nTotal                      272,000   272,000\n\nADJUSTMENTS:\n1. Closing inventory: $18,000\n2. Depreciation on equipment: $10,000 (straight line)\n3. Accrued salaries: $2,000\n4. Allowance for receivables: $1,100\n\nPROFIT OR LOSS:\nRevenue                   150,000\nLess: COS (80k+15k-18k)   (77,000)\nGross Profit                73,000\nLess: Salaries (25+2)      (27,000)\nLess: Rent                 (12,000)\nLess: Depreciation (8+10)  (18,000)\nNet Profit                  16,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Preparing Financial Statements from Trial Balance"?',
+              options: [
+                'Understanding the core concepts of Preparing Financial Statements from Trial Balance',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Preparing Financial Statements from Trial Balance?',
+              options: [
+                'List all income accounts (credit balances from trial balance)',
+                'Preparing Financial Statements from Trial Balance is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Preparing Financial Statements from Trial Balance?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Preparing Financial Statements from Trial Balance, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Preparing Financial Statements from Trial Balance?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Preparing Financial Statements from Trial Balance is accurate?',
+              options: [
+                'List all expense accounts (debit balances from trial balance)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Preparing Financial Statements from Trial Balance relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Preparing Financial Statements from Trial Balance?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Preparing Financial Statements from Trial Balance, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Preparing Financial Statements from Trial Balance, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -155,7 +1185,213 @@ export const financialAccountingCourse = {
               title: 'Ratio Calculation Example',
               code: 'FINANCIAL DATA:\nRevenue: $500,000\nCost of Sales: $300,000\nNet Profit: $50,000\nCurrent Assets: $200,000\nCurrent Liabilities: $100,000\nInventory: $80,000\nReceivables: $60,000\nTotal Assets: $400,000\nEquity: $250,000\nLong-term Debt: $150,000\n\nPROFITABILITY:\nGross Profit Margin = (500k-300k)/500k x 100 = 40%\nNet Profit Margin = 50k/500k x 100 = 10%\nReturn on Equity = 50k/250k x 100 = 20%\n\nLIQUIDITY:\nCurrent Ratio = 200k/100k = 2.0\nQuick Ratio = (200k-80k)/100k = 1.2\n\nEFFICIENCY:\nInventory Turnover = 300k/80k = 3.75 times\nReceivables Days = 60k/500k x 365 = 43.8 days\n\nGEARING:\nDebt-to-Equity = 150k/250k = 60%\nInterest Cover = 50k + interest / interest\n(assume interest $10k) = 60k/10k = 6x'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Financial Ratios & Analysis"?',
+              options: [
+                'Understanding the core concepts of Financial Ratios & Analysis',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Financial Ratios & Analysis?',
+              options: [
+                'Profitability Ratios:',
+                'Financial Ratios & Analysis is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Financial Ratios & Analysis?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Financial Ratios & Analysis, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Financial Ratios & Analysis?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Financial Ratios & Analysis is accurate?',
+              options: [
+                'Gross Profit Margin = Gross Profit / Revenue x 100',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Financial Ratios & Analysis relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Financial Ratios & Analysis?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Financial Ratios & Analysis, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Financial Ratios & Analysis, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Interpretation of Financial Statements"?',
+              options: [
+                'Understanding the core concepts of Interpretation of Financial Statements',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Interpretation of Financial Statements?',
+              options: [
+                'Profitability Ratios:',
+                'Interpretation of Financial Statements is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Interpretation of Financial Statements?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Interpretation of Financial Statements, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Interpretation of Financial Statements?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Interpretation of Financial Statements is accurate?',
+              options: [
+                'Gross Profit Margin = Gross Profit / Revenue x 100',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Interpretation of Financial Statements relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Interpretation of Financial Statements?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Interpretation of Financial Statements, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Interpretation of Financial Statements, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_cash_flow',
@@ -166,7 +1402,110 @@ export const financialAccountingCourse = {
               title: 'Cash Flow Statement (Indirect Method)',
               code: 'CASH FLOW STATEMENT FOR YEAR ENDED 31 DEC 2024\n\nOPERATING ACTIVITIES:\nProfit before tax                        60,000\nAdjustments for:\n  Depreciation                           15,000\n  Increase in receivables               (10,000)\n  Decrease in inventory                   5,000\n  Increase in payables                    8,000\n  Interest expense                        5,000\n                                         83,000\nInterest paid                            (5,000)\nTax paid                                (12,000)\nNet cash from operating activities        66,000\n\nINVESTING ACTIVITIES:\nPurchase of equipment                   (30,000)\nSale of investments                      10,000\nNet cash used in investing              (20,000)\n\nFINANCING ACTIVITIES:\nProceeds from share issue                25,000\nLoan repayment                          (15,000)\nDividends paid                         (10,000)\nNet cash from financing                             0\n                                          -----\nNet increase in cash                     46,000\nCash at beginning of year                24,000\nCash at end of year                      70,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Statement of Cash Flows (IAS 7)"?',
+              options: [
+                'Understanding the core concepts of Statement of Cash Flows (IAS 7)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Statement of Cash Flows (IAS 7)?',
+              options: [
+                'Operating Activities - principal revenue-producing activities',
+                'Statement of Cash Flows (IAS 7) is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Statement of Cash Flows (IAS 7)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Statement of Cash Flows (IAS 7), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Statement of Cash Flows (IAS 7)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Statement of Cash Flows (IAS 7) is accurate?',
+              options: [
+                'Investing Activities - acquisition/disposal of long-term assets',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Statement of Cash Flows (IAS 7) relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Statement of Cash Flows (IAS 7)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Statement of Cash Flows (IAS 7), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Statement of Cash Flows (IAS 7), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -200,7 +1539,213 @@ export const financialAccountingCourse = {
               title: 'PPE Accounting',
               code: 'PURCHASE OF MACHINERY:\nCost: $100,000 (including delivery $2,000, installation $3,000)\nUseful life: 10 years\nResidual value: $10,000\n\nInitial recognition:\nDr: Machinery         $100,000\nCr: Cash/Payables      $100,000\n\nDEPRECIATION - STRAIGHT LINE:\nAnnual = (100,000 - 10,000) / 10 = $9,000\n\nDr: Depreciation Expense   $9,000\nCr: Accumulated Deprec.    $9,000\n\nYear 1 Net Book Value: $100,000 - $9,000 = $91,000\nYear 5 Net Book Value: $100,000 - $45,000 = $55,000\n\nREVALUATION MODEL:\nYear 5: Fair value = $70,000\nCarrying amount = $55,000\nRevaluation surplus = $15,000\n\nDr: Machinery             $15,000 (accum dep recalculated)\nCr: Revaluation Surplus   $15,000\n\nDISPOSAL:\nSold for $60,000 at Year 7 (NBV = $37,000)\nDr: Cash        $60,000\nDr: Accum Dep   $63,000\nCr: Machinery  $100,000\nCr: Gain on Sale $23,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Property, Plant & Equipment (IAS 16)"?',
+              options: [
+                'Understanding the core concepts of Property, Plant & Equipment (IAS 16)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Property, Plant & Equipment (IAS 16)?',
+              options: [
+                'Cost Model: Cost less accumulated depreciation less impairment',
+                'Property, Plant & Equipment (IAS 16) is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Property, Plant & Equipment (IAS 16)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Property, Plant & Equipment (IAS 16), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Property, Plant & Equipment (IAS 16)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Property, Plant & Equipment (IAS 16) is accurate?',
+              options: [
+                'Revaluation Model: Fair value less subsequent depreciation less imp...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Property, Plant & Equipment (IAS 16) relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Property, Plant & Equipment (IAS 16)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Property, Plant & Equipment (IAS 16), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Property, Plant & Equipment (IAS 16), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Accounting for Assets"?',
+              options: [
+                'Understanding the core concepts of Accounting for Assets',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Accounting for Assets?',
+              options: [
+                'Cost Model: Cost less accumulated depreciation less impairment',
+                'Accounting for Assets is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Accounting for Assets?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Accounting for Assets, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Accounting for Assets?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Accounting for Assets is accurate?',
+              options: [
+                'Revaluation Model: Fair value less subsequent depreciation less imp...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Accounting for Assets relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Accounting for Assets?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Accounting for Assets, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Accounting for Assets, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_intangibles',
@@ -211,7 +1756,110 @@ export const financialAccountingCourse = {
               title: 'Intangible Assets',
               code: 'EXAMPLE 1: PATENT PURCHASE\nPatent purchased for $50,000, legal life 20 years\nEconomic life: 10 years\n\nInitial:\nDr: Patent          $50,000\nCr: Cash             $50,000\n\nAnnual amortization (10 years):\nDr: Amortization Expense $5,000\nCr: Patent               $5,000\n\nEXAMPLE 2: INTERNALLY GENERATED\nResearch costs: $25,000 - EXPENSE\nDevelopment costs: $40,000 - CAPITALIZE\n(assuming technical feasibility, intent, etc.)\n\nDr: Research Expense     $25,000\nDr: Development Asset    $40,000\nCr: Cash                 $65,000\n\nEXAMPLE 3: IMPAIRMENT\nPatent generating cash flows: $30,000 NPV\nCarrying amount: $40,000\nImpairment loss: $10,000\n\nDr: Impairment Loss     $10,000\nCr: Patent              $10,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Intangible Assets (IAS 38)"?',
+              options: [
+                'Understanding the core concepts of Intangible Assets (IAS 38)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Intangible Assets (IAS 38)?',
+              options: [
+                'Identifiable (separable or arising from contractual rights)',
+                'Intangible Assets (IAS 38) is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Intangible Assets (IAS 38)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Intangible Assets (IAS 38), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Intangible Assets (IAS 38)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Intangible Assets (IAS 38) is accurate?',
+              options: [
+                'Controlled by entity',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Intangible Assets (IAS 38) relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Intangible Assets (IAS 38)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Intangible Assets (IAS 38), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Intangible Assets (IAS 38), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -245,7 +1893,213 @@ export const financialAccountingCourse = {
               title: 'Provisions Examples',
               code: 'EXAMPLE 1: WARRANTY PROVISION\nSold 1,000 units at $500 each\nWarranty: 1 year, estimated 2% defect rate\nCost to repair each: $200\n\nProvision = 1,000 x 2% x $200 = $4,000\n\nDr: Warranty Expense      $4,000\nCr: Warranty Provision    $4,000\n\nWhen actual repairs occur:\nDr: Warranty Provision    $X\nCr: Cash/Inventory        $X\n\nEXAMPLE 2: LEGAL CLAIM\nCompany faces lawsuit, lawyers estimate\n70% probability of losing, settlement $100,000\n\nRecognize provision:\nDr: Legal Expense         $100,000\nCr: Provision for Claims  $100,000\n\nIf probability was 30%:\nDisclose as contingent liability in notes\n\nEXAMPLE 3: RESTRUCTURING\nMust have detailed plan and valid expectation\n\nProvision includes:\n- Lease termination penalties\n- Employee termination benefits\n- NOT: future operating losses, training, marketing'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Provisions & Contingencies (IAS 37)"?',
+              options: [
+                'Understanding the core concepts of Provisions & Contingencies (IAS 37)',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Provisions & Contingencies (IAS 37)?',
+              options: [
+                'Present obligation (legal or constructive) from past event',
+                'Provisions & Contingencies (IAS 37) is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Provisions & Contingencies (IAS 37)?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Provisions & Contingencies (IAS 37), what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Provisions & Contingencies (IAS 37)?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Provisions & Contingencies (IAS 37) is accurate?',
+              options: [
+                'Probable outflow of resources',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Provisions & Contingencies (IAS 37) relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Provisions & Contingencies (IAS 37)?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Provisions & Contingencies (IAS 37), what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Provisions & Contingencies (IAS 37), you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Accounting for Liabilities"?',
+              options: [
+                'Understanding the core concepts of Accounting for Liabilities',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Accounting for Liabilities?',
+              options: [
+                'Present obligation (legal or constructive) from past event',
+                'Accounting for Liabilities is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Accounting for Liabilities?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Accounting for Liabilities, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Accounting for Liabilities?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Accounting for Liabilities is accurate?',
+              options: [
+                'Probable outflow of resources',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Accounting for Liabilities relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Accounting for Liabilities?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Accounting for Liabilities, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Accounting for Liabilities, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fa_taxation',
@@ -256,7 +2110,110 @@ export const financialAccountingCourse = {
               title: 'Deferred Tax Calculation',
               code: 'EXAMPLE: DEFERRED TAX\n\nAsset: Equipment $100,000\n\nYear 1:\nAccounting depreciation (straight-line 10yr): $10,000\nTax depreciation (25% reducing balance): $25,000\n\nCarrying amount: $90,000\nTax base: $75,000\nTemporary difference: $15,000 (taxable)\nDeferred tax liability @ 25%: $3,750\n\nEntry:\nDr: Tax Expense           $3,750\nCr: Deferred Tax Liability $3,750\n\nYear 2:\nAccounting depreciation: $10,000\nTax depreciation: $18,750 (25% x 75,000)\n\nCarrying amount: $80,000\nTax base: $56,250\nTemporary difference: $23,750\nDeferred tax liability @ 25%: $5,938\nIncrease: $5,938 - $3,750 = $2,188\n\nDr: Tax Expense           $2,188\nCr: Deferred Tax Liability $2,188\n\nREVERSAL:\nWhen asset fully depreciated for tax,\nDTL reverses as timing differences unwind.'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Taxation in Financial Statements"?',
+              options: [
+                'Understanding the core concepts of Taxation in Financial Statements',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Taxation in Financial Statements?',
+              options: [
+                'Tax payable on taxable profits for the period',
+                'Taxation in Financial Statements is irrelevant to Financial Accounting (ACCA)',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Taxation in Financial Statements?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Taxation in Financial Statements, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Taxation in Financial Statements?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Taxation in Financial Statements is accurate?',
+              options: [
+                'Calculated based on tax authority rules',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Taxation in Financial Statements relate to Financial Accounting (ACCA)?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Taxation in Financial Statements?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Taxation in Financial Statements, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Taxation in Financial Statements, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [

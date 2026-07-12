@@ -20,7 +20,316 @@ export const goCourse = {
               title: 'Hello, Go!',
               code: 'package main\n\nimport "fmt"\n\nfunc main() {\n    fmt.Println("Hello, Go!")\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "What is Go?"?',
+              options: [
+                'Understanding the core concepts of What is Go?',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in What is Go??',
+              options: [
+                'Fast compilation',
+                'What is Go? is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of What is Go??',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with What is Go?, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning What is Go??',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about What is Go? is accurate?',
+              options: [
+                'Built-in concurrency with goroutines',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does What is Go? relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of What is Go??',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving What is Go?, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying What is Go?, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to Go"?',
+              options: [
+                'Understanding the core concepts of Introduction to Go',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to Go?',
+              options: [
+                'Fast compilation',
+                'Introduction to Go is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to Go?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to Go, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to Go?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to Go is accurate?',
+              options: [
+                'Built-in concurrency with goroutines',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to Go relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to Go?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to Go, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to Go, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Go"?',
+              options: [
+                'Understanding the core concepts of Go',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Go?',
+              options: [
+                'Fast compilation',
+                'Go is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Go?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Go, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Go?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Go is accurate?',
+              options: [
+                'Built-in concurrency with goroutines',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Go relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Go?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Go, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Go, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'go_setup',
@@ -31,7 +340,110 @@ export const goCourse = {
               title: 'Initialize a Module',
               code: '# Create a new module\nmkdir hello\ncd hello\ngo mod init hello\n\n# Create main.go and run\ngo run main.go'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Setting Up Go"?',
+              options: [
+                'Understanding the core concepts of Setting Up Go',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Setting Up Go?',
+              options: [
+                'Download from golang.org',
+                'Setting Up Go is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Setting Up Go?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Setting Up Go, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Setting Up Go?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Setting Up Go is accurate?',
+              options: [
+                'Install the package for your OS',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Setting Up Go relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Setting Up Go?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Setting Up Go, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Setting Up Go, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         },
         {
           id: 'go_syntax',
@@ -42,7 +454,110 @@ export const goCourse = {
               title: 'Variables and Functions',
               code: 'package main\n\nimport "fmt"\n\nfunc add(a int, b int) int {\n    return a + b\n}\n\nfunc main() {\n    name := "Go"\n    version := 1.22\n    sum := add(3, 4)\n    fmt.Printf("%s v%.1f: 3+4=%d\\n", name, version, sum)\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Go Syntax Basics"?',
+              options: [
+                'Understanding the core concepts of Go Syntax Basics',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Go Syntax Basics?',
+              options: [
+                'No semicolons needed',
+                'Go Syntax Basics is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Go Syntax Basics?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Go Syntax Basics, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Go Syntax Basics?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Go Syntax Basics is accurate?',
+              options: [
+                'Types come after variable names: var x int',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Go Syntax Basics relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Go Syntax Basics?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Go Syntax Basics, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Go Syntax Basics, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -76,7 +591,213 @@ export const goCourse = {
               title: 'Basic Goroutine',
               code: 'package main\n\nimport (\n    "fmt"\n    "time"\n)\n\nfunc say(msg string) {\n    for i := 0; i < 3; i++ {\n        fmt.Println(msg)\n        time.Sleep(100 * time.Millisecond)\n    }\n}\n\nfunc main() {\n    go say("async")  // runs concurrently\n    say("sync")       // runs on main thread\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Goroutines"?',
+              options: [
+                'Understanding the core concepts of Goroutines',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Goroutines?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Goroutines?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Goroutines, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Goroutines?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Goroutines?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Goroutines relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Goroutines?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Goroutines, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Goroutines, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Concurrency in Go"?',
+              options: [
+                'Understanding the core concepts of Concurrency in Go',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Concurrency in Go?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Concurrency in Go?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Concurrency in Go, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Concurrency in Go?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Concurrency in Go?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Concurrency in Go relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Concurrency in Go?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Concurrency in Go, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Concurrency in Go, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'go_channels',
@@ -87,7 +808,110 @@ export const goCourse = {
               title: 'Channel Communication',
               code: 'package main\n\nimport "fmt"\n\nfunc sum(s []int, c chan int) {\n    total := 0\n    for _, v := range s {\n        total += v\n    }\n    c <- total\n}\n\nfunc main() {\n    s := []int{1, 2, 3, 4, 5}\n    c := make(chan int)\n    go sum(s[:3], c)\n    go sum(s[3:], c)\n    x, y := <-c, <-c\n    fmt.Println(x+y) // 15\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Channels"?',
+              options: [
+                'Understanding the core concepts of Channels',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Channels?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Channels?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Channels, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Channels?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Channels?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Channels relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Channels?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Channels, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Channels, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         },
         {
           id: 'go_select',
@@ -98,7 +922,110 @@ export const goCourse = {
               title: 'Select Example',
               code: 'package main\n\nimport (\n    "fmt"\n    "time"\n)\n\nfunc main() {\n    ch1 := make(chan string)\n    ch2 := make(chan string)\n\n    go func() {\n        time.Sleep(1 * time.Second)\n        ch1 <- "one"\n    }()\n    go func() {\n        time.Sleep(2 * time.Second)\n        ch2 <- "two"\n    }()\n\n    select {\n    case msg := <-ch1:\n        fmt.Println(msg)\n    case msg := <-ch2:\n        fmt.Println(msg)\n    case <-time.After(3 * time.Second):\n        fmt.Println("timeout")\n    }\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Select Statement"?',
+              options: [
+                'Understanding the core concepts of Select Statement',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Select Statement?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Select Statement?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Select Statement, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Select Statement?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Select Statement?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Select Statement relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Select Statement?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Select Statement, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Select Statement, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -132,7 +1059,213 @@ export const goCourse = {
               title: 'Interface Example',
               code: 'package main\n\nimport "fmt"\n\ntype Animal interface {\n    Speak() string\n}\n\ntype Dog struct{}\nfunc (d Dog) Speak() string { return "Woof!" }\n\ntype Cat struct{}\nfunc (c Cat) Speak() string { return "Meow!" }\n\nfunc main() {\n    animals := []Animal{Dog{}, Cat{}}\n    for _, a := range animals {\n        fmt.Println(a.Speak())\n    }\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Interfaces"?',
+              options: [
+                'Understanding the core concepts of Interfaces',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Interfaces?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Interfaces?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Interfaces, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Interfaces?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Interfaces?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Interfaces relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Interfaces?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Interfaces, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Interfaces, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Advanced Go"?',
+              options: [
+                'Understanding the core concepts of Advanced Go',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Advanced Go?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Advanced Go?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Advanced Go, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Advanced Go?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Advanced Go?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Advanced Go relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Advanced Go?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Advanced Go, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Advanced Go, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'go_errors',
@@ -143,7 +1276,110 @@ export const goCourse = {
               title: 'Error Handling Pattern',
               code: 'package main\n\nimport (\n    "errors"\n    "fmt"\n)\n\nfunc divide(a, b float64) (float64, error) {\n    if b == 0 {\n        return 0, errors.New("division by zero")\n    }\n    return a / b, nil\n}\n\nfunc main() {\n    result, err := divide(10, 0)\n    if err != nil {\n        fmt.Println("Error:", err)\n        return\n    }\n    fmt.Println(result)\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Error Handling"?',
+              options: [
+                'Understanding the core concepts of Error Handling',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Error Handling?',
+              options: [
+                'errors.New("message")',
+                'Error Handling is irrelevant to Go',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Error Handling?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Error Handling, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Error Handling?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Error Handling is accurate?',
+              options: [
+                'fmt.Errorf("code %d failed", code)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Error Handling relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Error Handling?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Error Handling, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Error Handling, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         },
         {
           id: 'go_modules',
@@ -154,7 +1390,110 @@ export const goCourse = {
               title: 'Custom Package',
               code: '// math/util.go\npackage math\n\nfunc Add(a, b int) int {\n    return a + b\n}\n\n// main.go\npackage main\n\nimport (\n    "fmt"\n    "myproject/math"\n)\n\nfunc main() {\n    fmt.Println(math.Add(2, 3))\n}'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Packages and Modules"?',
+              options: [
+                'Understanding the core concepts of Packages and Modules',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement best describes Packages and Modules?',
+              options: [
+                'It covers important concepts in Go',
+                'It has no practical applications',
+                'It is completely obsolete',
+                'It only applies to hardware'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Packages and Modules?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Packages and Modules, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Packages and Modules?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which is true about Packages and Modules?',
+              options: [
+                'It is an important topic in Go',
+                'It is irrelevant',
+                'It was deprecated',
+                'It only works on specific systems'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Packages and Modules relate to Go?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Packages and Modules?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Packages and Modules, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Packages and Modules, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [

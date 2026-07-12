@@ -1,5 +1,5 @@
-import React, { useMemo } from 'react';
-import { View, Text, Image, StyleSheet, TouchableOpacity, ScrollView, Platform } from 'react-native';
+import React, { useMemo, useState, useEffect } from 'react';
+import { View, Text, Image, StyleSheet, TouchableOpacity, ScrollView, Platform, TextInput } from 'react-native';
 import PropTypes from 'prop-types';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useProgress } from '../context/ProgressContext';
@@ -27,6 +27,9 @@ export default function HomeScreen({ navigation }) {
   const insets = useSafeAreaInsets();
 
   const { questions } = useCommunity();
+  const [searchQuery, setSearchQuery] = useState('');
+  const [page, setPage] = useState(1);
+  const COURSES_PER_PAGE = 6;
   const badges = useMemo(() => getBadges(completedLessons, totalLessons, overallPercent), [completedLessons, totalLessons, overallPercent]);
 
   const lastAccessedCourse = useMemo(() => {
@@ -44,6 +47,21 @@ export default function HomeScreen({ navigation }) {
     if (!last && coursesArray.length > 0) last = coursesArray[0];
     return last;
   }, []);
+
+  const filteredCourses = useMemo(() => {
+    if (!searchQuery.trim()) return coursesArray;
+    const q = searchQuery.toLowerCase();
+    return coursesArray.filter(course =>
+      course.title.toLowerCase().includes(q) ||
+      (course.subtitle && course.subtitle.toLowerCase().includes(q))
+    );
+  }, [searchQuery]);
+
+  useEffect(() => { setPage(1); }, [searchQuery]);
+
+  const totalPages = Math.ceil(filteredCourses.length / COURSES_PER_PAGE);
+  const displayedCourses = filteredCourses.slice(0, page * COURSES_PER_PAGE);
+  const hasMore = page < totalPages;
 
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
@@ -127,20 +145,52 @@ export default function HomeScreen({ navigation }) {
 
       <View style={styles.coursesSection}>
         <Text style={[styles.sectionTitle, { color: theme.text }]}>Available Courses</Text>
+        <View style={[styles.searchContainer, { backgroundColor: theme.surface, borderColor: theme.border }]}>
+          <Text style={styles.searchIcon}>🔍</Text>
+          <TextInput
+            style={[styles.searchInput, { color: theme.text }]}
+            placeholder="Search courses..."
+            placeholderTextColor={theme.textSecondary}
+            value={searchQuery}
+            onChangeText={setSearchQuery}
+            accessibilityLabel="Search courses"
+          />
+          {searchQuery.length > 0 && (
+            <TouchableOpacity onPress={() => setSearchQuery('')} accessibilityLabel="Clear search">
+              <Text style={[styles.clearBtn, { color: theme.textSecondary }]}>✕</Text>
+            </TouchableOpacity>
+          )}
+        </View>
         {loading ? (
           <Text style={[styles.loadingText, { color: theme.textSecondary }]}>Loading progress...</Text>
+        ) : filteredCourses.length === 0 ? (
+          <Text style={[styles.loadingText, { color: theme.textSecondary }]}>No courses match your search.</Text>
         ) : (
-          coursesArray.map((course) => {
-            const progress = getCourseProgress(course.id, course.chapters);
-            return (
-              <CourseCard
-                key={course.id}
-                course={course}
-                progress={progress}
-                onPress={() => navigation.navigate('CourseDetail', { courseId: course.id })}
-              />
-            );
-          })
+          <>
+            {displayedCourses.map((course) => {
+              const progress = getCourseProgress(course.id, course.chapters);
+              return (
+                <CourseCard
+                  key={course.id}
+                  course={course}
+                  progress={progress}
+                  onPress={() => navigation.navigate('CourseDetail', { courseId: course.id })}
+                />
+              );
+            })}
+            {hasMore && (
+              <TouchableOpacity
+                style={[styles.loadMoreBtn, { borderColor: theme.border }]}
+                onPress={() => setPage(p => p + 1)}
+                accessibilityLabel="Load more courses"
+                accessibilityRole="button"
+              >
+                <Text style={[styles.loadMoreText, { color: '#4A90D9' }]}>
+                  Load More ({displayedCourses.length}/{filteredCourses.length})
+                </Text>
+              </TouchableOpacity>
+            )}
+          </>
         )}
       </View>
 
@@ -324,6 +374,41 @@ const styles = StyleSheet.create({
   },
   coursesSection: {
     padding: 16,
+  },
+  searchContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    borderRadius: 12,
+    borderWidth: 1,
+    paddingHorizontal: 12,
+    marginBottom: 12,
+    height: 44,
+  },
+  searchIcon: {
+    fontSize: 16,
+    marginRight: 8,
+  },
+  searchInput: {
+    flex: 1,
+    fontSize: 15,
+    paddingVertical: 0,
+  },
+  clearBtn: {
+    fontSize: 16,
+    fontWeight: '700',
+    marginLeft: 8,
+    paddingHorizontal: 4,
+  },
+  loadMoreBtn: {
+    borderWidth: 1,
+    borderRadius: 12,
+    paddingVertical: 12,
+    alignItems: 'center',
+    marginTop: 4,
+  },
+  loadMoreText: {
+    fontSize: 14,
+    fontWeight: '600',
   },
   section: {
     paddingHorizontal: 16,

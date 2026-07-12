@@ -20,7 +20,316 @@ export const financialRecordsCourse = {
               title: 'Key Terms',
               code: 'Assets    = Resources owned (cash, inventory, equipment)\nLiabilities = Amounts owed (loans, payables)\nEquity    = Owner\'s interest (capital, retained earnings)\nIncome    = Money earned (sales, fees)\nExpenses  = Costs incurred (rent, salaries, utilities)\n\nAccounting Equation:\nAssets = Liabilities + Equity'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "What are Financial Records?"?',
+              options: [
+                'Understanding the core concepts of What are Financial Records?',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in What are Financial Records??',
+              options: [
+                'Track income and expenses',
+                'What are Financial Records? is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of What are Financial Records??',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with What are Financial Records?, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning What are Financial Records??',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about What are Financial Records? is accurate?',
+              options: [
+                'Monitor business performance',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does What are Financial Records? relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of What are Financial Records??',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving What are Financial Records?, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying What are Financial Records?, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Introduction to Financial Records"?',
+              options: [
+                'Understanding the core concepts of Introduction to Financial Records',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Introduction to Financial Records?',
+              options: [
+                'Track income and expenses',
+                'Introduction to Financial Records is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Introduction to Financial Records?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Introduction to Financial Records, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Introduction to Financial Records?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Introduction to Financial Records is accurate?',
+              options: [
+                'Monitor business performance',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Introduction to Financial Records relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Introduction to Financial Records?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Introduction to Financial Records, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Introduction to Financial Records, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Financial Records"?',
+              options: [
+                'Understanding the core concepts of Financial Records',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Financial Records?',
+              options: [
+                'Track income and expenses',
+                'Financial Records is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Financial Records?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Financial Records, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Financial Records?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Financial Records is accurate?',
+              options: [
+                'Monitor business performance',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Financial Records relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Financial Records?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Financial Records, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Financial Records, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_source_docs',
@@ -31,7 +340,110 @@ export const financialRecordsCourse = {
               title: 'Source Document Example',
               code: 'INVOICE #INV-2024-001\nDate: 15 March 2024\n\nFrom: TechSupply Co.\nTo: Business Solutions Ltd.\n\nItem                Qty  Price  Total\nLaptop Stand        10   25.00  250.00\nUSB-C Hub           5    35.00  175.00\n--------------------------------\nTotal (excl VAT):        425.00\nVAT (20%):                85.00\nTotal Due:                510.00\nPayment Terms: Net 30 days'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Source Documents"?',
+              options: [
+                'Understanding the core concepts of Source Documents',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Source Documents?',
+              options: [
+                'Sales Invoice - issued when goods/services are sold on credit',
+                'Source Documents is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Source Documents?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Source Documents, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Source Documents?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Source Documents is accurate?',
+              options: [
+                'Purchase Invoice - received from suppliers',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Source Documents relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Source Documents?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Source Documents, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Source Documents, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -65,7 +477,213 @@ export const financialRecordsCourse = {
               title: 'Double Entry Examples',
               code: 'Transaction: Invested $10,000 cash into business\nDebit:  Cash (Asset)      $10,000\nCredit: Capital (Equity)   $10,000\n\nTransaction: Purchased inventory for $2,000 cash\nDebit:  Inventory (Asset)  $2,000\nCredit: Cash (Asset)       $2,000\n\nTransaction: Made credit sale of $5,000\nDebit:  Accounts Receivable  $5,000\nCredit: Sales Revenue        $5,000\n\nTransaction: Paid rent $1,000\nDebit:  Rent Expense    $1,000\nCredit: Cash            $1,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Debits and Credits"?',
+              options: [
+                'Understanding the core concepts of Debits and Credits',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Debits and Credits?',
+              options: [
+                'Assets: Increase = Debit, Decrease = Credit',
+                'Debits and Credits is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Debits and Credits?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Debits and Credits, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Debits and Credits?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Debits and Credits is accurate?',
+              options: [
+                'Liabilities: Increase = Credit, Decrease = Debit',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Debits and Credits relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Debits and Credits?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Debits and Credits, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Debits and Credits, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Double Entry Bookkeeping"?',
+              options: [
+                'Understanding the core concepts of Double Entry Bookkeeping',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Double Entry Bookkeeping?',
+              options: [
+                'Assets: Increase = Debit, Decrease = Credit',
+                'Double Entry Bookkeeping is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Double Entry Bookkeeping?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Double Entry Bookkeeping, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Double Entry Bookkeeping?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Double Entry Bookkeeping is accurate?',
+              options: [
+                'Liabilities: Increase = Credit, Decrease = Debit',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Double Entry Bookkeeping relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Double Entry Bookkeeping?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Double Entry Bookkeeping, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Double Entry Bookkeeping, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_ledger',
@@ -76,7 +694,110 @@ export const financialRecordsCourse = {
               title: 'T-Account Example',
               code: 'CASH ACCOUNT\n-------------------------------------\nDebit (Inflows)  |  Credit (Outflows)\n-------------------------------------\nCapital  10,000  |  Inventory  2,000\nSales     5,000  |  Rent       1,000\n                 |  Balance c/d 12,000\n-------------------------------------\nTotal    15,000  |  Total     15,000\n-------------------------------------\nBalance b/d 12,000\n\nSALES ACCOUNT\n-------------------------------------\nDebit            |  Credit\n-------------------------------------\n                 |  Cash      5,000\n                 |  AR        5,000\nBalance c/d 10,000|\n-------------------------------------\nTotal    10,000  |  Total    10,000\n-------------------------------------\n                 |  Balance b/d 10,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Ledger Accounts"?',
+              options: [
+                'Understanding the core concepts of Ledger Accounts',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Ledger Accounts?',
+              options: [
+                'Left side = Debit side',
+                'Ledger Accounts is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Ledger Accounts?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Ledger Accounts, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Ledger Accounts?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Ledger Accounts is accurate?',
+              options: [
+                'Right side = Credit side',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Ledger Accounts relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Ledger Accounts?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Ledger Accounts, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Ledger Accounts, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -110,7 +831,213 @@ export const financialRecordsCourse = {
               title: 'Trial Balance Example',
               code: 'TRIAL BALANCE AS AT 31 MARCH 2024\n\nAccount                    Debit     Credit\n------------------------------------------\nCash                       12,000\nAccounts Receivable         5,000\nInventory                   3,000\nEquipment                  15,000\nAccounts Payable                      4,000\nLoan Payable                          10,000\nCapital                              10,000\nSales                                25,000\nPurchases                  10,000\nRent Expense                 2,000\nSalaries                     3,000\n------------------------------------------\nTotal                     50,000    50,000\n------------------------------------------'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Purpose & Preparation"?',
+              options: [
+                'Understanding the core concepts of Purpose & Preparation',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Purpose & Preparation?',
+              options: [
+                'Calculate balance of each ledger account',
+                'Purpose & Preparation is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Purpose & Preparation?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Purpose & Preparation, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Purpose & Preparation?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Purpose & Preparation is accurate?',
+              options: [
+                'List all accounts with debit balances',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Purpose & Preparation relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Purpose & Preparation?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Purpose & Preparation, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Purpose & Preparation, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Trial Balance"?',
+              options: [
+                'Understanding the core concepts of Trial Balance',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Trial Balance?',
+              options: [
+                'Calculate balance of each ledger account',
+                'Trial Balance is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Trial Balance?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Trial Balance, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Trial Balance?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Trial Balance is accurate?',
+              options: [
+                'List all accounts with debit balances',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Trial Balance relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Trial Balance?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Trial Balance, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Trial Balance, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_tb_errors',
@@ -121,7 +1048,110 @@ export const financialRecordsCourse = {
               title: 'Correcting Errors',
               code: 'Error: Sale of $500 recorded as $50\nCorrection:\nDebit:  Sales account       $450\nCredit: Accounts Receivable  $450\n(To increase entry from $50 to $500)\n\nError: Purchase of equipment debited to purchases\nCorrection:\nDebit:  Equipment       $5,000\nCredit: Purchases        $5,000\n(Error of principle correction)\n\nError: Rent payment $2,000 not recorded\nCorrection:\nDebit:  Rent Expense    $2,000\nCredit: Cash            $2,000\n(Error of omission correction)'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Correcting Errors"?',
+              options: [
+                'Understanding the core concepts of Correcting Errors',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Correcting Errors?',
+              options: [
+                'Error of Omission - transaction not recorded at all',
+                'Correcting Errors is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Correcting Errors?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Correcting Errors, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Correcting Errors?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Correcting Errors is accurate?',
+              options: [
+                'Error of Commission - correct amount, wrong account',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Correcting Errors relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Correcting Errors?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Correcting Errors, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Correcting Errors, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -155,7 +1185,213 @@ export const financialRecordsCourse = {
               title: 'Income Statement Example',
               code: 'INCOME STATEMENT FOR YEAR ENDED 31 MARCH 2024\n\nSales Revenue                        100,000\nLess: Cost of Sales\n  Opening Inventory     10,000\n  Add: Purchases        55,000\n  Less: Closing Inv    (12,000)\n                       ---------\nCost of Sales                        53,000\n                       ---------\nGROSS PROFIT                         47,000\n\nOperating Expenses:\n  Rent Expense          8,000\n  Salaries             15,000\n  Utilities             2,000\n  Depreciation          3,000\n  Other Expenses        2,000\n                       ---------\nTotal Expenses                      30,000\n                       ---------\nNET PROFIT                           17,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Income Statement"?',
+              options: [
+                'Understanding the core concepts of Income Statement',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Income Statement?',
+              options: [
+                'Revenue (Sales) - total income from operations',
+                'Income Statement is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Income Statement?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Income Statement, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Income Statement?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Income Statement is accurate?',
+              options: [
+                'Cost of Sales - direct costs of goods sold',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Income Statement relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Income Statement?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Income Statement, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Income Statement, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Financial Statements"?',
+              options: [
+                'Understanding the core concepts of Financial Statements',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Financial Statements?',
+              options: [
+                'Revenue (Sales) - total income from operations',
+                'Financial Statements is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Financial Statements?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Financial Statements, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Financial Statements?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Financial Statements is accurate?',
+              options: [
+                'Cost of Sales - direct costs of goods sold',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Financial Statements relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Financial Statements?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Financial Statements, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Financial Statements, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_balance_sheet',
@@ -166,7 +1402,110 @@ export const financialRecordsCourse = {
               title: 'Balance Sheet Example',
               code: 'STATEMENT OF FINANCIAL POSITION AS AT 31 MARCH 2024\n\nASSETS\nNon-Current Assets:\n  Property, Plant & Equipment   50,000\n  Vehicles                      15,000\n  Equipment                      8,000\n                                ------    73,000\n\nCurrent Assets:\n  Inventory                     12,000\n  Accounts Receivable            8,000\n  Cash                           5,000\n                                ------    25,000\n                                ------\nTOTAL ASSETS                             98,000\n\nEQUITY & LIABILITIES\nEquity:\n  Capital                       20,000\n  Retained Earnings             40,000\n                                ------    60,000\n\nNon-Current Liabilities:\n  Bank Loan                             20,000\n\nCurrent Liabilities:\n  Accounts Payable               8,000\n  Accrued Expenses              10,000\n                                ------    18,000\n                                ------\nTOTAL EQUITY & LIABILITIES               98,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Statement of Financial Position"?',
+              options: [
+                'Understanding the core concepts of Statement of Financial Position',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Statement of Financial Position?',
+              options: [
+                'Non-Current Assets - long-term resources (property, equipment, vehi...',
+                'Statement of Financial Position is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Statement of Financial Position?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Statement of Financial Position, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Statement of Financial Position?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Statement of Financial Position is accurate?',
+              options: [
+                'Current Assets - short-term resources (cash, inventory, receivables)',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Statement of Financial Position relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Statement of Financial Position?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Statement of Financial Position, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Statement of Financial Position, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -200,7 +1539,213 @@ export const financialRecordsCourse = {
               title: 'Receivables Control Account',
               code: 'ACCOUNTS RECEIVABLE CONTROL ACCOUNT\n\nDate  Details          Amount | Date  Details          Amount\n--------------------------------|--------------------------------\nApr1  Balance b/d     15,000 | Apr30 Cash received     12,000\nApr30 Sales           25,000 | Apr30 Discounts allowed   500\n                              | Apr30 Returns inwards    800\n                              | Apr30 Bad debts         200\n                              | Apr30 Balance c/d     26,500\n------                  ------|------                  ------\nTotal                  40,000 | Total                  40,000\n------                  ------|------                  ------\nMay1  Balance b/d     26,500 |\n\nCheck: Individual customer\naccount totals = 26,500'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Receivables Control Account"?',
+              options: [
+                'Understanding the core concepts of Receivables Control Account',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Receivables Control Account?',
+              options: [
+                'Debit: Opening balance, credit sales',
+                'Receivables Control Account is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Receivables Control Account?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Receivables Control Account, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Receivables Control Account?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Receivables Control Account is accurate?',
+              options: [
+                'Credit: Cash received, discounts allowed, returns, bad debts writte...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Receivables Control Account relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Receivables Control Account?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Receivables Control Account, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Receivables Control Account, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Control Accounts"?',
+              options: [
+                'Understanding the core concepts of Control Accounts',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Control Accounts?',
+              options: [
+                'Debit: Opening balance, credit sales',
+                'Control Accounts is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Control Accounts?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Control Accounts, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Control Accounts?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Control Accounts is accurate?',
+              options: [
+                'Credit: Cash received, discounts allowed, returns, bad debts writte...',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Control Accounts relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Control Accounts?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Control Accounts, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Control Accounts, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_payables_control',
@@ -211,7 +1756,110 @@ export const financialRecordsCourse = {
               title: 'Payables Control Account',
               code: 'ACCOUNTS PAYABLE CONTROL ACCOUNT\n\nDate  Details          Amount | Date  Details          Amount\n--------------------------------|--------------------------------\nApr30 Cash paid        18,000 | Apr1  Balance b/d     12,000\nApr30 Discounts recvd     300 | Apr30 Purchases        20,000\nApr30 Returns outwards   700 |\nApr30 Balance c/d     13,000 |\n------                  ------|------                  ------\nTotal                  32,000 | Total                  32,000\n------                  ------|------                  ------\n                              | May1  Balance b/d     13,000\n\nCheck: Individual supplier\naccount totals = 13,000'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Payables Control Account"?',
+              options: [
+                'Understanding the core concepts of Payables Control Account',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Payables Control Account?',
+              options: [
+                'Credit: Opening balance, credit purchases',
+                'Payables Control Account is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Payables Control Account?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Payables Control Account, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Payables Control Account?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Payables Control Account is accurate?',
+              options: [
+                'Debit: Cash paid, discounts received, returns, allowances',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Payables Control Account relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Payables Control Account?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Payables Control Account, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Payables Control Account, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
@@ -245,7 +1893,213 @@ export const financialRecordsCourse = {
               title: 'Bank Reconciliation Statement',
               code: 'BANK RECONCILIATION STATEMENT\nAS AT 31 MARCH 2024\n\nBalance as per Bank Statement          5,200\nAdd: Unpresented Cheques\n  Cheque #102                          800\n  Cheque #105                          400\n                                       ----   1,200\n                                              6,400\nLess: Uncredited Deposits\n  Deposit 28 March                     1,000\n  Deposit 30 March                       600\n                                       ---- (1,600)\n                                              4,800\n\nBalance as per Cash Book                        4,800\n\nCASH BOOK UPDATES:\nBank Charges                       Dr: Bank charges\n  Cr: Cash\nDirect Debit - Insurance           Dr: Insurance\n  Cr: Cash\nDishonored Cheque                  Dr: Receivables\n  Cr: Cash'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Purpose & Process"?',
+              options: [
+                'Understanding the core concepts of Purpose & Process',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Purpose & Process?',
+              options: [
+                'Timing differences:',
+                'Purpose & Process is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Purpose & Process?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Purpose & Process, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Purpose & Process?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Purpose & Process is accurate?',
+              options: [
+                'Unpresented cheques - issued but not yet cleared',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Purpose & Process relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Purpose & Process?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Purpose & Process, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Purpose & Process, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        ,
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Bank Reconciliation"?',
+              options: [
+                'Understanding the core concepts of Bank Reconciliation',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Bank Reconciliation?',
+              options: [
+                'Timing differences:',
+                'Bank Reconciliation is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Bank Reconciliation?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Bank Reconciliation, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Bank Reconciliation?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Bank Reconciliation is accurate?',
+              options: [
+                'Unpresented cheques - issued but not yet cleared',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Bank Reconciliation relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Bank Reconciliation?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Bank Reconciliation, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Bank Reconciliation, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
+          ]
+        
         },
         {
           id: 'fr_bank_rec_practice',
@@ -256,7 +2110,110 @@ export const financialRecordsCourse = {
               title: 'Complete Example',
               code: 'Cash Book Balance (before adjustments):  3,500 Dr\n\nItems on bank statement not in cash book:\n1. Bank charges: $75\n2. Direct debit - rent: $2,000\n3. Interest received: $50\n4. Dishonored cheque: $300\n\nUpdated Cash Book:\nDr Side: Balance 3,500 + Interest 50 = 3,550\nCr Side: Bank charges 75 + Rent 2,000\n         + Dishonored cheque 300 = 2,375\nUpdated Balance: 3,550 - 2,375 = 1,175 Dr\n\nBank Statement Balance: 2,500 Cr\n\nReconciliation:\nBalance per bank statement    2,500\nAdd: Unpresented cheques        780\n                              3,280\nLess: Uncredited deposits    (2,105)\nBalance per cash book          1,175'
             }
+          ],
+          practiceQuestions: [
+            {
+              question: 'What is the primary focus of "Practical Reconciliation"?',
+              options: [
+                'Understanding the core concepts of Practical Reconciliation',
+                'Installing software dependencies',
+                'Debugging production applications',
+                'Writing documentation only'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which of the following is a key concept in Practical Reconciliation?',
+              options: [
+                'Bank charges: Debit expense, Credit cash',
+                'Practical Reconciliation is irrelevant to Financial Records',
+                'Only theoretical with no practical use',
+                'Deprecated and no longer used'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is an important aspect of Practical Reconciliation?',
+              options: [
+                'Understanding the fundamentals and their application',
+                'Memorizing without comprehension',
+                'Skipping practical exercises',
+                'Ignoring error handling'
+              ],
+              correct: 0
+            },
+            {
+              question: 'When working with Practical Reconciliation, what is a recommended practice?',
+              options: [
+                'Understanding the fundamentals before advancing',
+                'Skipping basics for advanced topics',
+                'Ignoring documentation',
+                'Never testing your work'
+              ],
+              correct: 0
+            },
+            {
+              question: 'What is a common mistake when learning Practical Reconciliation?',
+              options: [
+                'Not practicing with hands-on examples',
+                'Reading too much documentation',
+                'Asking questions',
+                'Starting with advanced topics'
+              ],
+              correct: 0
+            },
+            {
+              question: 'Which statement about Practical Reconciliation is accurate?',
+              options: [
+                'Interest income: Debit cash, Credit income',
+                'This topic is obsolete',
+                'It only applies to legacy systems',
+                'It has no real-world use'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How does Practical Reconciliation relate to Financial Records?',
+              options: [
+                'It is a fundamental building block',
+                'It is completely unrelated',
+                'It was replaced by newer methods',
+                'It only applies to theory'
+              ],
+              correct: 0
+            },
+            {
+              question: 'How can you improve your understanding of Practical Reconciliation?',
+              options: [
+                'Practice regularly with exercises and examples',
+                'Only read without hands-on work',
+                'Memorize without understanding',
+                'Skip to the next topic immediately'
+              ],
+              correct: 0
+            },
+            {
+              question: 'In a practical scenario involving Practical Reconciliation, what is the best approach?',
+              options: [
+                'Start with basics and gradually build complexity',
+                'Jump to the most advanced technique',
+                'Avoid using this concept',
+                'Copy code without understanding'
+              ],
+              correct: 0
+            },
+            {
+              question: 'After studying Practical Reconciliation, you should be able to:',
+              options: [
+                'Apply the key concepts in practical situations',
+                'Forget everything immediately',
+                'Only use this in theory',
+                'Avoid this topic in real projects'
+              ],
+              correct: 0
+            }
           ]
+        
         }
       ],
       quiz: [
