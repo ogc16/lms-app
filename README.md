@@ -64,20 +64,20 @@ npx jest HomeScreen
 ```bash
 # Install EAS CLI
 npm install -g eas-cli
-
+```
 # Build APK (cloud build via EAS)
+``` bash
 npx eas build --platform android --profile preview
  or eas build --profile preview --platform android
 
 ```
 # production build
-```
+```bash
 eas build
 ```
-
-```
 # local build
-cd android; .gradlew.bat assembleDebug
+```bash
+cd android/.gradlew.bat assembleDebug
 ```
 
 ## Courses
