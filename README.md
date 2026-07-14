@@ -70,8 +70,13 @@ npx eas build --platform android --profile preview
  or eas build --profile preview --platform android
 
 ```
+# production build
+```
+eas build
+```
 
 ```
+# local build
 cd android; .gradlew.bat assembleDebug
 ```
 
