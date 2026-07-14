@@ -67,7 +67,10 @@ npm install -g eas-cli
 
 # Build APK (cloud build via EAS)
 npx eas build --platform android --profile preview
+ or eas build --profile preview --platform android
+
 ```
+
 ```
 cd android; .gradlew.bat assembleDebug
 ```
