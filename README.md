@@ -1,6 +1,34 @@
 # 📚 MyLec
 
-A mobile learning app built with [Expo React Native](https://expo.dev) that teaches programming, computer science, and business through interactive lessons, code examples, and quizzes.
+A mobile learning app built with [Expo](https://expo.dev) + React Native that teaches programming, computer science, and business through interactive lessons, code examples, and quizzes.
+
+> **Caution (hobby project):** This app is a personal hobby/learning project, not a substitute for formal education. The course material may be incomplete or contain mistakes. If you want to learn a discipline seriously, seek qualified professionals, accredited courses, and primary references.
+
+## Screenshots & Demo
+
+Media below shows the app in **mobile** and **web** views. (Add your own captures to `docs/screenshots/` and `docs/demo.webm` — see [Recording your own](#recording-your-own).)
+
+### Mobile view
+
+| Home | Course | Lesson |
+|------|--------|--------|
+| ![Home screen (mobile)](docs/screenshots/mobile-home.png) | ![Course screen (mobile)](docs/screenshots/mobile-course.png) | ![Lesson screen (mobile)](docs/screenshots/mobile-lesson.png) |
+
+### Web view
+
+![Web view](docs/screenshots/web-home.png)
+
+### Video demo
+
+> GitHub renders `.mp4`/`.mov`/`.webm` when dropped into the README on the web editor, or you can link a file:
+
+[▶ Watch the demo video](docs/demo.webm)
+
+### Recording your own
+
+- **Screenshots (mobile):** run `npx expo start`, open on a device/Expo Go, then capture the Home, a course, and a lesson screen. Save them as `docs/screenshots/mobile-home.png`, `mobile-course.png`, `mobile-lesson.png`.
+- **Screenshot (web):** run `npm run web` and capture the home view as `docs/screenshots/web-home.png`.
+- **Video:** record a short flow (browse → open a course → complete a lesson/quiz). Save as `docs/demo.webm` (or `.mp4`) in `docs/`.
 
 ## Features
 
@@ -18,8 +46,8 @@ A mobile learning app built with [Expo React Native](https://expo.dev) that teac
 
 ## Tech Stack
 
-- **Framework**: [Expo](https://expo.dev) (SDK 54) + React Native
-- **Navigation**: React Navigation (Stack + Bottom Tabs)
+- **Framework**: [Expo](https://expo.dev) (SDK 58) + React Native 0.88 / React 19
+- **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (file-based routing, Stack + Tabs)
 - **Storage**: AsyncStorage (local progress persistence)
 - **Build**: EAS Build
 - **PDF Generation**: expo-print
@@ -113,38 +141,23 @@ cd android/.gradlew.bat assembleDebug
 ## Project Structure
 
 ```
+app/                      # Expo Router routes (file-based)
+├── _layout.js            # Root providers + Stack
+├── (tabs)/               # Bottom tabs (Home, Progress, Profile)
+├── course/[courseId]/    # Course, lesson, quiz, certificate routes
+├── ask.js                # Community Q&A
+└── question/[questionId].js
 src/
 ├── __tests__/            # Jest tests (46 tests across 10 suites)
-│   ├── HomeScreen.test.js
-│   ├── CourseDetailScreen.test.js
-│   ├── LessonScreen.test.js
-│   ├── QuizScreen.test.js
-│   ├── ProgressScreen.test.js
-│   ├── ProfileScreen.test.js
-│   ├── CertificateScreen.test.js
-│   ├── AskQuestionScreen.test.js
-│   ├── streak.test.js
-│   └── Components.test.js
 ├── components/           # Reusable UI components
-│   ├── CourseCard.js
-│   ├── LessonListItem.js
-│   ├── ProgressBar.js
-│   └── StatCard.js
-├── context/              # React context providers
-│   ├── ThemeContext.js
-│   └── ProgressContext.js
+├── context/              # Theme + Progress + Community providers
 ├── data/                 # Course content (24 courses)
 ├── hooks/                # useOverallStats
-├── utils/                # streak helpers (nextStreak, hasStudiedToday)
-├── screens/              # App screens (7)
-│   ├── HomeScreen.js
-│   ├── CourseDetailScreen.js
-│   ├── LessonScreen.js
-│   ├── QuizScreen.js
-│   ├── ProgressScreen.js
-│   ├── ProfileScreen.js
-│   └── CertificateScreen.js
-└── navigation/           # Navigation configuration
+├── navigation/           # Router adapters (useLegacyNavigation/useScreenRoute)
+├── screens/              # Screen UI (kept presentation-focused)
+└── utils/                # streak helpers (nextStreak, hasStudiedToday)
+docs/
+└── screenshots/          # README media (mobile/web screenshots, demo video)
 ```
 
 ## License

@@ -40,6 +40,9 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "plugins": [
+      "expo-router"
+    ],
     "extra": {
       "eas": {
         "projectId": "e5c6b4bb-2fa3-4f39-8b53-011f7f98cd8b"
