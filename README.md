@@ -71,9 +71,15 @@ cd lms-app
 # Install dependencies
 npm install
 
-# Start dev server
+# Start dev server (Expo Go by default)
 npx expo start
 ```
+
+> **Opening in Expo Go:** use the QR code from `npx expo start`; it produces an
+> `exp://` link. If your phone says “no app can handle this link”, the server was
+> started for a development build (`--dev-client`) instead of Expo Go. Run
+> `npx expo start --go` to force Expo Go. A development build requires its own
+> installed app (and `expo-dev-client`) — it cannot be opened by Expo Go.
 
 ### Running Tests
 
