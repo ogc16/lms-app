@@ -38,7 +38,7 @@
   "jest": {
     "preset": "jest-expo",
     "transformIgnorePatterns": [
-      "node_modules/(?!(react-native|@react-native|@react-navigation|react-native-gesture-handler|react-native-reanimated|react-native-screens|react-native-safe-area-context|@react-native-async-storage|expo|expo-modules-core|expo-print|expo-sharing|expo-status-bar)/)"
+      "node_modules/(?!(react-native|@react-native|@react-navigation|react-native-gesture-handler|react-native-reanimated|react-native-screens|react-native-safe-area-context|@react-native-async-storage|expo|expo-modules-core|expo-image-picker|expo-print|expo-sharing|expo-status-bar)/)"
     ],
     "setupFiles": [
       "./jest.setup.js"

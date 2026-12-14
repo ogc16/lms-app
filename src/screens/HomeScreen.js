@@ -10,10 +10,10 @@ import CourseCard from '../components/CourseCard';
 import ProgressBar from '../components/ProgressBar';
 import useOverallStats from '../hooks/useOverallStats';
 
-function getBadges(completedLessons, totalLessons, overallPercent) {
+function getBadges(completedLessons, totalLessons, overallPercent, streak) {
   const badges = [];
   if (totalLessons > 0) badges.push({ icon: '🌱', label: 'Beginner Learner', unlocked: true });
-  if (completedLessons >= 5) badges.push({ icon: '🔥', label: 'Consistency Streak', unlocked: true });
+  if (streak >= 3) badges.push({ icon: '🔥', label: `${streak}-Day Streak`, unlocked: true });
   if (overallPercent >= 25) badges.push({ icon: '⭐', label: 'Quarter Master', unlocked: true });
   if (overallPercent >= 50) badges.push({ icon: '🏅', label: 'Halfway Hero', unlocked: true });
   if (overallPercent >= 100) badges.push({ icon: '🏆', label: 'Course Complete', unlocked: true });
@@ -22,7 +22,7 @@ function getBadges(completedLessons, totalLessons, overallPercent) {
 
 export default function HomeScreen({ navigation }) {
   const { theme } = useTheme();
-  const { getCourseProgress, userName, profilePicture, isLessonComplete, getQuizScore, loading } = useProgress();
+  const { getCourseProgress, userName, profilePicture, isLessonComplete, getQuizScore, loading, streak } = useProgress();
   const { totalLessons, completedLessons, overallPercent } = useOverallStats(coursesArray, isLessonComplete, getQuizScore);
   const insets = useSafeAreaInsets();
 
@@ -30,7 +30,7 @@ export default function HomeScreen({ navigation }) {
   const [searchQuery, setSearchQuery] = useState('');
   const [page, setPage] = useState(1);
   const COURSES_PER_PAGE = 6;
-  const badges = useMemo(() => getBadges(completedLessons, totalLessons, overallPercent), [completedLessons, totalLessons, overallPercent]);
+  const badges = useMemo(() => getBadges(completedLessons, totalLessons, overallPercent, streak), [completedLessons, totalLessons, overallPercent, streak]);
 
   const lastAccessedCourse = useMemo(() => {
     let last = null;

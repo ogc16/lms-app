@@ -21,7 +21,7 @@ jest.setTimeout(30000);
 describe('ProfileScreen', () => {
   it('renders header with default name', async () => {
     const { getByText } = await renderScreen();
-    expect(getByText(/Learner/)).toBeTruthy();
+    expect(getByText(/^Learner/)).toBeTruthy();
   });
 
   it('renders settings section', async () => {

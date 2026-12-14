@@ -10,7 +10,7 @@ import CourseCard from '../components/CourseCard';
 
 export default function ProgressScreen({ navigation }) {
   const { theme, isDark } = useTheme();
-  const { getCourseProgress, isLessonComplete, getQuizScore, resetProgress } = useProgress();
+  const { getCourseProgress, isLessonComplete, getQuizScore, resetProgress, streak, studiedToday } = useProgress();
   const { totalLessons, completedLessons, totalQuizzes, completedQuizzes, overallPercent } = useOverallStats(coursesArray, isLessonComplete, getQuizScore);
 
   return (
@@ -49,14 +49,16 @@ export default function ProgressScreen({ navigation }) {
         <View style={styles.streakInfo}>
           <Text style={[styles.streakText, { color: theme.text }]}>Learning Streak</Text>
           <Text style={[styles.streakSubtext, { color: theme.textSecondary }]}>
-            {completedLessons > 0
-              ? `You've completed ${completedLessons} lessons so far!`
-              : 'Start a lesson to begin tracking'}
+            {streak === 0
+              ? 'Complete a lesson or quiz to start a streak'
+              : studiedToday
+                ? "You've studied today — keep it going!"
+                : 'Study today to keep your streak alive'}
           </Text>
         </View>
         <View style={[styles.streakCount, { backgroundColor: isDark ? '#D4A017' : '#F39C12' }]}>
-          <Text style={styles.streakCountText}>{completedLessons}</Text>
-          <Text style={styles.streakCountLabel}>done</Text>
+          <Text style={styles.streakCountText}>{streak}</Text>
+          <Text style={styles.streakCountLabel}>{streak === 1 ? 'day' : 'days'}</Text>
         </View>
       </View>
 

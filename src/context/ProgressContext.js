@@ -1,13 +1,20 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import PropTypes from 'prop-types';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { nextStreak, hasStudiedToday } from '../utils/streak';
 
 const ProgressContext = createContext();
 
 const STORAGE_KEY = '@lms_progress';
 const CURRENT_VERSION = 2;
 
-const defaultMeta = { userName: 'Learner', profilePicture: null };
+function createDefaultMeta() {
+  return {
+    userName: 'Learner',
+    profilePicture: null,
+    streak: { count: 0, lastStudyDate: null },
+  };
+}
 
 function createEnrollment() {
   return {
@@ -59,6 +66,7 @@ function migrateOldData(old) {
   }
   if (!meta.userName) meta.userName = 'Learner';
   if (!meta.profilePicture) meta.profilePicture = null;
+  if (!meta.streak) meta.streak = { count: 0, lastStudyDate: null };
 
   Object.keys(old).forEach(key => {
     if (key.startsWith('_')) return;
@@ -136,7 +144,18 @@ export function ProgressProvider({ children }) {
       if (stored) {
         const parsed = JSON.parse(stored);
         if (parsed._version === CURRENT_VERSION) {
-          if (!parsed._meta) parsed._meta = { ...defaultMeta };
+          let changed = false;
+          if (!parsed._meta) {
+            parsed._meta = createDefaultMeta();
+            changed = true;
+          }
+          if (!parsed._meta.streak) {
+            parsed._meta = { ...parsed._meta, streak: { count: 0, lastStudyDate: null } };
+            changed = true;
+          }
+          if (changed) {
+            await AsyncStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+          }
           setData(parsed);
         } else {
           const migrated = migrateOldData(parsed);
@@ -144,11 +163,11 @@ export function ProgressProvider({ children }) {
           setData(migrated);
         }
       } else {
-        setData({ _version: CURRENT_VERSION, _meta: { ...defaultMeta }, enrollments: {} });
+        setData({ _version: CURRENT_VERSION, _meta: createDefaultMeta(), enrollments: {} });
       }
     } catch (e) {
       console.warn('Failed to load progress', e);
-      setData({ _version: CURRENT_VERSION, _meta: { ...defaultMeta }, enrollments: {} });
+      setData({ _version: CURRENT_VERSION, _meta: createDefaultMeta(), enrollments: {} });
     } finally {
       setLoading(false);
     }
@@ -227,6 +246,9 @@ export function ProgressProvider({ children }) {
       enrollment.lastAccessedDate = new Date().toISOString();
       if (enrollment.status === 'enrolled') enrollment.status = 'in_progress';
 
+      next._meta = { ...(next._meta || createDefaultMeta()) };
+      next._meta.streak = nextStreak(next._meta.streak);
+
       saveData(next);
       return next;
     });
@@ -295,6 +317,9 @@ export function ProgressProvider({ children }) {
 
       enrollment.lastAccessedDate = new Date().toISOString();
       if (enrollment.status === 'enrolled') enrollment.status = 'in_progress';
+
+      next._meta = { ...(next._meta || createDefaultMeta()) };
+      next._meta.streak = nextStreak(next._meta.streak);
 
       saveData(next);
       return next;
@@ -416,7 +441,7 @@ export function ProgressProvider({ children }) {
   }, [data, saveData]);
 
   const resetProgress = useCallback(async () => {
-    const fresh = { _version: CURRENT_VERSION, _meta: { ...defaultMeta }, enrollments: {} };
+    const fresh = { _version: CURRENT_VERSION, _meta: createDefaultMeta(), enrollments: {} };
     setData(fresh);
     await AsyncStorage.removeItem(STORAGE_KEY);
   }, []);
@@ -456,6 +481,9 @@ export function ProgressProvider({ children }) {
     loading,
     userName: data?._meta?.userName || 'Learner',
     profilePicture: data?._meta?.profilePicture || null,
+    streak: data?._meta?.streak?.count || 0,
+    lastStudyDate: data?._meta?.streak?.lastStudyDate || null,
+    studiedToday: hasStudiedToday(data?._meta?.streak),
     setUserName,
     setProfilePicture,
     markLessonComplete,

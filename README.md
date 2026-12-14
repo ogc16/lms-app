@@ -8,6 +8,7 @@ A mobile learning app built with [Expo React Native](https://expo.dev) that teac
 - **Interactive Lessons**: Step-by-step lessons with code examples and toggleable code blocks
 - **Chapter Quizzes**: Multiple-choice quizzes with instant feedback and review
 - **Progress Tracking**: Auto-saves completed lessons and quiz scores locally via AsyncStorage
+- **Daily Streaks**: Tracks consecutive days with lesson or quiz activity (once per day, resets after a missed day)
 - **Progress Dashboard**: Visual progress bars and per-course completion indicators
 - **Profile Screen**: Stats, course breakdown, dark mode toggle, detailed progress report
 - **Theme Toggle**: Light/dark mode across all screens
@@ -113,7 +114,7 @@ cd android/.gradlew.bat assembleDebug
 
 ```
 src/
-├── __tests__/            # Jest smoke tests (27 tests across 8 suites)
+├── __tests__/            # Jest tests (46 tests across 10 suites)
 │   ├── HomeScreen.test.js
 │   ├── CourseDetailScreen.test.js
 │   ├── LessonScreen.test.js
@@ -121,6 +122,8 @@ src/
 │   ├── ProgressScreen.test.js
 │   ├── ProfileScreen.test.js
 │   ├── CertificateScreen.test.js
+│   ├── AskQuestionScreen.test.js
+│   ├── streak.test.js
 │   └── Components.test.js
 ├── components/           # Reusable UI components
 │   ├── CourseCard.js
@@ -131,6 +134,8 @@ src/
 │   ├── ThemeContext.js
 │   └── ProgressContext.js
 ├── data/                 # Course content (24 courses)
+├── hooks/                # useOverallStats
+├── utils/                # streak helpers (nextStreak, hasStudiedToday)
 ├── screens/              # App screens (7)
 │   ├── HomeScreen.js
 │   ├── CourseDetailScreen.js

@@ -10,10 +10,10 @@ import StatCard from '../components/StatCard';
 import ProgressBar from '../components/ProgressBar';
 import CourseCard from '../components/CourseCard';
 
-function getBadges(completedLessons, totalLessons, overallPercent) {
+function getBadges(completedLessons, totalLessons, overallPercent, streak) {
   const badges = [];
   if (totalLessons > 0) badges.push({ icon: '🌱', label: 'Beginner Learner', unlocked: true });
-  if (completedLessons >= 5) badges.push({ icon: '🔥', label: 'Consistency Streak', unlocked: true });
+  if (streak >= 3) badges.push({ icon: '🔥', label: `${streak}-Day Streak`, unlocked: true });
   if (overallPercent >= 25) badges.push({ icon: '⭐', label: 'Quarter Master', unlocked: true });
   if (overallPercent >= 50) badges.push({ icon: '🏅', label: 'Halfway Hero', unlocked: true });
   if (overallPercent >= 100) badges.push({ icon: '🏆', label: 'Course Complete', unlocked: true });
@@ -22,9 +22,9 @@ function getBadges(completedLessons, totalLessons, overallPercent) {
 
 export default function ProfileScreen({ navigation }) {
   const { theme, isDark, toggleTheme } = useTheme();
-  const { getCourseProgress, isLessonComplete, getQuizScore, resetProgress, userName, setUserName, profilePicture, setProfilePicture } = useProgress();
+  const { getCourseProgress, isLessonComplete, getQuizScore, resetProgress, userName, setUserName, profilePicture, setProfilePicture, streak } = useProgress();
   const { totalLessons, completedLessons, totalQuizzes, completedQuizzes, overallPercent } = useOverallStats(coursesArray, isLessonComplete, getQuizScore);
-  const badges = useMemo(() => getBadges(completedLessons, totalLessons, overallPercent), [completedLessons, totalLessons, overallPercent]);
+  const badges = useMemo(() => getBadges(completedLessons, totalLessons, overallPercent, streak), [completedLessons, totalLessons, overallPercent, streak]);
   const [editingName, setEditingName] = useState(false);
   const [nameInput, setNameInput] = useState(userName);
 
