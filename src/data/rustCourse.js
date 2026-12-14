@@ -2,7 +2,7 @@ export const rustCourse = {
   id: 'rust',
   title: 'Rust',
   subtitle: 'Build blazingly fast with Rust',
-  icon: '🦀',
+  icon: 'box',
   color: '#DE3E2E',
   bgColor: '#FFF0ED',
   description: 'Rust is a systems programming language focused on safety, speed, and concurrency. It guarantees memory safety without a garbage collector.',

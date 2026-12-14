@@ -2,7 +2,7 @@ export const cybersecurityCourse = {
   id: 'cybersecurity',
   title: 'Introduction to Cybersecurity',
   subtitle: 'Become a Cybersecurity Analyst',
-  icon: '🔒',
+  icon: 'lock',
   color: '#2E7D32',
   bgColor: '#E8F5E9',
   description: 'Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. Learn to defend against threats, analyze vulnerabilities, and build a career in security.',

@@ -2,7 +2,7 @@ export const ethicalhackerCourse = {
   id: 'ethicalhacker',
   title: 'Ethical Hacker',
   subtitle: 'Master Ethical Hacking',
-  icon: '🛡️',
+  icon: 'shield',
   color: '#C62828',
   bgColor: '#FFEBEE',
   description: 'Ethical hacking involves authorized attempts to bypass system security to identify vulnerabilities. Learn the tools, techniques, and mindset of a penetration tester.',

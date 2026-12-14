@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView, useWindowDimensions } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useProgress } from '../context/ProgressContext';
 import { useTheme } from '../context/ThemeContext';
@@ -30,7 +31,7 @@ export default function CourseDetailScreen({ route, navigation }) {
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
       <View style={[styles.header, { backgroundColor: course.color }]}>
-        <Text style={styles.courseIcon}>{course.icon}</Text>
+        <Feather name={course.icon || 'book'} size={48} color="#fff" style={styles.courseIcon} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" />
         <Text style={styles.courseTitle}>{course.title}</Text>
         <Text style={styles.courseDesc}>{course.description}</Text>
         <ProgressBar progress={overallProgress} color="#fff" backgroundColor="rgba(255,255,255,0.3)" height={8} showLabel labelColor="#E8F0FE" />
@@ -44,7 +45,7 @@ export default function CourseDetailScreen({ route, navigation }) {
           accessibilityLabel="View course certificate"
           accessibilityRole="button"
         >
-          <Text style={[styles.certificateIcon, { fontSize: s(36), marginRight: s(14) }]}>🏆</Text>
+          <Feather name="award" size={s(36)} color={isDark ? '#D4B896' : '#5e0e08'} style={{ marginRight: s(14) }} />
           <View style={styles.certificateBannerText}>
             <Text style={[styles.certificateBannerTitle, { color: isDark ? '#D4B896' : '#5e0e08', fontSize: s(18) }]}>Course Completed!</Text>
             <Text style={[styles.certificateBannerSubtitle, { color: isDark ? '#B89B72' : '#5e0e08', fontSize: s(13) }]}>Tap to view your certificate</Text>
@@ -99,7 +100,7 @@ export default function CourseDetailScreen({ route, navigation }) {
                 accessibilityLabel={quizScore ? `Retake quiz, previous score ${quizScore.score} out of ${quizScore.total}` : 'Take chapter quiz'}
                 accessibilityRole="button"
               >
-                <Text style={styles.quizIcon}>🧠</Text>
+                <Feather name="help-circle" size={18} color="#F39C12" style={styles.quizIcon} />
                 <Text style={styles.quizText}>
                   {quizScore ? `Retake Quiz (${quizScore.score}/${quizScore.total})` : 'Take Chapter Quiz'}
                 </Text>
@@ -128,7 +129,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   courseIcon: {
-    fontSize: 48,
     marginBottom: 8,
   },
   courseTitle: {
@@ -157,10 +157,6 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.15,
     shadowRadius: 12,
-  },
-  certificateIcon: {
-    fontSize: 36,
-    marginRight: 14,
   },
   certificateBannerText: {
     flex: 1,
@@ -226,7 +222,6 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   quizIcon: {
-    fontSize: 18,
     marginRight: 12,
   },
   quizText: {

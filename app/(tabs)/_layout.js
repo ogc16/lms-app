@@ -1,13 +1,19 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import { Tabs } from 'expo-router';
 import { useTheme } from '../../src/context/ThemeContext';
 
 function TabIcon({ label, focused, colors }) {
-  const icons = { Home: '🏠', Progress: '📊', Profile: '👤' };
+  const icons = { Home: 'home', Progress: 'bar-chart-2', Profile: 'user' };
   return (
     <View style={styles.tabIconContainer}>
-      <Text style={[styles.tabIcon, focused && { opacity: 1 }]}>{icons[label]}</Text>
+      <Feather
+        name={icons[label]}
+        size={22}
+        color={focused ? colors.primary : colors.inactive}
+        style={[styles.tabIcon, focused && { opacity: 1 }]}
+      />
       <Text style={[styles.tabLabel, { color: focused ? colors.primary : colors.inactive }]}>{label}</Text>
     </View>
   );
@@ -65,7 +71,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   tabIcon: {
-    fontSize: 22,
     opacity: 0.6,
   },
   tabLabel: {

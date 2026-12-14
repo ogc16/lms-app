@@ -2,7 +2,7 @@ export const nextjsCourse = {
   id: 'nextjs',
   title: 'Next.js',
   subtitle: 'React framework for production',
-  icon: '▲',
+  icon: 'triangle',
   color: '#000000',
   bgColor: '#F5F5F5',
   description: 'Next.js is a React framework for building full-stack web applications. It provides server-side rendering, static generation, API routes, and file-based routing out of the box.',

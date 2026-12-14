@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { View, Text, TextInput, Image, StyleSheet, ScrollView, TouchableOpacity, Switch, Alert } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import * as ImagePicker from 'expo-image-picker';
 import { useProgress } from '../context/ProgressContext';
@@ -12,11 +13,11 @@ import CourseCard from '../components/CourseCard';
 
 function getBadges(completedLessons, totalLessons, overallPercent, streak) {
   const badges = [];
-  if (totalLessons > 0) badges.push({ icon: '🌱', label: 'Beginner Learner', unlocked: true });
-  if (streak >= 3) badges.push({ icon: '🔥', label: `${streak}-Day Streak`, unlocked: true });
-  if (overallPercent >= 25) badges.push({ icon: '⭐', label: 'Quarter Master', unlocked: true });
-  if (overallPercent >= 50) badges.push({ icon: '🏅', label: 'Halfway Hero', unlocked: true });
-  if (overallPercent >= 100) badges.push({ icon: '🏆', label: 'Course Complete', unlocked: true });
+  if (totalLessons > 0) badges.push({ icon: 'activity', label: 'Beginner Learner', unlocked: true });
+  if (streak >= 3) badges.push({ icon: 'zap', label: `${streak}-Day Streak`, unlocked: true });
+  if (overallPercent >= 25) badges.push({ icon: 'star', label: 'Quarter Master', unlocked: true });
+  if (overallPercent >= 50) badges.push({ icon: 'award', label: 'Halfway Hero', unlocked: true });
+  if (overallPercent >= 100) badges.push({ icon: 'check-circle', label: 'Course Complete', unlocked: true });
   return badges;
 }
 
@@ -52,10 +53,10 @@ export default function ProfileScreen({ navigation }) {
           {profilePicture ? (
             <Image source={{ uri: profilePicture }} style={styles.avatarImage} />
           ) : (
-            <Text style={styles.avatar}>👤</Text>
+            <Feather name="user" size={40} color={theme.headerText} />
           )}
           <View style={styles.cameraBadge}>
-            <Text style={styles.cameraIcon}>📷</Text>
+            <Feather name="camera" size={12} color="#fff" />
           </View>
         </TouchableOpacity>
         {editingName ? (
@@ -78,7 +79,10 @@ export default function ProfileScreen({ navigation }) {
           />
         ) : (
           <TouchableOpacity onPress={() => { setNameInput(userName); setEditingName(true); }} accessibilityLabel="Edit name" accessibilityRole="button">
-            <Text style={[styles.headerTitle, { color: theme.headerText }]}>{userName} ✏️</Text>
+            <View style={styles.nameRow}>
+              <Text style={[styles.headerTitle, { color: theme.headerText }]}>{userName}</Text>
+              <Feather name="edit-2" size={18} color={theme.headerText} style={styles.editIcon} />
+            </View>
           </TouchableOpacity>
         )}
         <Text style={[styles.headerSubtitle, { color: theme.textSecondary }]}>Keep learning every day</Text>
@@ -102,11 +106,11 @@ export default function ProfileScreen({ navigation }) {
       </View>
 
       <View style={styles.section}>
-        <Text style={[styles.sectionTitle, { color: theme.text }]}>🏅 Badges</Text>
+        <Text style={[styles.sectionTitle, { color: theme.text }]}>Badges</Text>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.badgesScroll}>
           {badges.map((badge, idx) => (
             <View key={idx} style={[styles.badgeCard, { backgroundColor: theme.surface }]}>
-              <Text style={styles.badgeIcon}>{badge.icon}</Text>
+              <Feather name={badge.icon} size={28} color={theme.text} style={styles.badgeIcon} />
               <Text style={[styles.badgeLabel, { color: theme.text }]}>{badge.label}</Text>
             </View>
           ))}
@@ -133,7 +137,7 @@ export default function ProfileScreen({ navigation }) {
         <Text style={[styles.sectionTitle, { color: theme.text }]}>Settings</Text>
         <View style={[styles.settingRow, { backgroundColor: theme.surface }]}>
           <View style={styles.settingInfo}>
-            <Text style={styles.settingIcon}>{isDark ? '🌙' : '☀️'}</Text>
+            <Feather name={isDark ? 'moon' : 'sun'} size={24} color={theme.text} style={styles.settingIcon} />
             <View>
               <Text style={[styles.settingLabel, { color: theme.text }]}>Dark Mode</Text>
               <Text style={[styles.settingDescription, { color: theme.textSecondary }]}>Switch between light and dark theme</Text>
@@ -156,7 +160,7 @@ export default function ProfileScreen({ navigation }) {
           accessibilityLabel="Detailed progress report"
           accessibilityRole="button"
         >
-          <Text style={styles.actionIcon}>📊</Text>
+          <Feather name="bar-chart-2" size={20} color={theme.text} style={styles.actionIcon} />
           <Text style={[styles.actionText, { color: theme.text }]}>Detailed Progress Report</Text>
           <Text style={[styles.actionArrow, { color: theme.textSecondary }]}>›</Text>
         </TouchableOpacity>
@@ -169,7 +173,7 @@ export default function ProfileScreen({ navigation }) {
           accessibilityLabel="Reset all progress"
           accessibilityRole="button"
         >
-          <Text style={styles.actionIcon}>🔄</Text>
+          <Feather name="rotate-ccw" size={20} color="#E74C3C" style={styles.actionIcon} />
           <Text style={styles.dangerText}>Reset All Progress</Text>
           <Text style={[styles.actionArrow, { color: theme.textSecondary }]}>›</Text>
         </TouchableOpacity>
@@ -210,9 +214,6 @@ const styles = StyleSheet.create({
     height: 80,
     borderRadius: 40,
   },
-  avatar: {
-    fontSize: 40,
-  },
   cameraBadge: {
     position: 'absolute',
     bottom: -2,
@@ -226,12 +227,16 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: '#fff',
   },
-  cameraIcon: {
-    fontSize: 12,
-  },
   headerTitle: {
     fontSize: 24,
     fontWeight: '800',
+  },
+  nameRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  editIcon: {
+    marginLeft: 8,
   },
   headerSubtitle: {
     fontSize: 14,
@@ -290,7 +295,6 @@ const styles = StyleSheet.create({
     marginRight: 12,
   },
   settingIcon: {
-    fontSize: 24,
     marginRight: 12,
   },
   settingLabel: {
@@ -314,7 +318,6 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   actionIcon: {
-    fontSize: 20,
     marginRight: 12,
   },
   actionText: {
@@ -353,7 +356,6 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   badgeIcon: {
-    fontSize: 32,
     marginBottom: 6,
   },
   badgeLabel: {

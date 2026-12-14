@@ -2,7 +2,7 @@ export const cppCourse = {
   id: 'cpp',
   title: 'C++',
   subtitle: 'Master C++ programming',
-  icon: '⚡',
+  icon: 'cpu',
   color: '#00599C',
   bgColor: '#E3F2FD',
   description: 'C++ is a powerful, high-performance programming language used for system programming, game development, and applications where speed matters.',

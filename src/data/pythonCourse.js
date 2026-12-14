@@ -2,7 +2,7 @@ export const pythonCourse = {
   id: 'python',
   title: 'Python',
   subtitle: 'Learn Python from scratch',
-  icon: '🐍',
+  icon: 'code',
   color: '#3776AB',
   bgColor: '#E8F0FE',
   description: 'Python is a versatile, high-level programming language known for its readability and simplicity. Perfect for beginners and powerful enough for experts.',

@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useProgress } from '../context/ProgressContext';
 import { useTheme } from '../context/ThemeContext';
@@ -109,7 +110,7 @@ export default function LessonScreen({ route, navigation }) {
         {lesson.codeExamples.length > 0 && (
           <View style={styles.codeSection}>
             <View style={styles.codeSectionHeader}>
-              <Text style={[styles.codeSectionTitle, { color: theme.text }]}>💻 Code Examples</Text>
+              <Text style={[styles.codeSectionTitle, { color: theme.text }]}>Code Examples</Text>
               <TouchableOpacity
                 style={styles.toggleAllButton}
                 onPress={handleToggleAll}
@@ -150,8 +151,9 @@ export default function LessonScreen({ route, navigation }) {
         accessibilityLabel={completed ? 'Continue to next lesson' : 'Mark as complete and continue'}
         accessibilityRole="button"
       >
+        <Feather name="check" size={18} color="#fff" />
         <Text style={styles.completeButtonText}>
-          {completed ? '✅ Continue to Next Lesson' : '✓ Mark as Complete & Continue'}
+          {completed ? 'Continue to Next Lesson' : 'Mark as Complete & Continue'}
         </Text>
       </TouchableOpacity>
     </ScrollView>
@@ -242,6 +244,9 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 18,
     alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: 8,
   },
   completedButton: {
     backgroundColor: '#1E8449',

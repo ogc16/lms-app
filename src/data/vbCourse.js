@@ -2,7 +2,7 @@ export const vbCourse = {
   id: 'vb',
   title: 'Visual Basic',
   subtitle: 'Rapid application development',
-  icon: '💠',
+  icon: 'monitor',
   color: '#945DB7',
   bgColor: '#F3E5F5',
   description: 'Visual Basic (.NET) is an approachable, object-oriented language from Microsoft that enables rapid development of Windows applications, automation scripts, and enterprise tools with a gentle learning curve.',

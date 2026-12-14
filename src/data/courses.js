@@ -2,7 +2,6 @@ import { pythonCourse } from './pythonCourse';
 import { cppCourse } from './cppCourse';
 import { cybersecurityCourse } from './cybersecurityCourse';
 import { ethicalhackerCourse } from './ethicalhackerCourse';
-import { bitCoreCourse } from './bitCoreCourse';
 import { goCourse } from './goCourse';
 import { swiftCourse } from './swiftCourse';
 import { csharpCourse } from './csharpCourse';
@@ -15,13 +14,6 @@ import { financialRecordsCourse } from './financialRecordsCourse';
 import { operationsManagementCourse } from './operationsManagementCourse';
 import { financialAccountingCourse } from './financialAccountingCourse';
 import { databaseCourse } from './databaseCourse';
-import { gisCourse } from './gisCourse';
-import { mobileComputingCourse } from './mobileComputingCourse';
-import { ooadCourse } from './ooadCourse';
-import { webAppDevCourse } from './webAppDevCourse';
-import { calculusCourse } from './calculusCourse';
-import { softwareEngineeringCourse } from './softwareEngineeringCourse';
-import { oopCourse } from './oopCourse';
 import { rustCourse } from './rustCourse';
 import { coursesMeta } from './coursesMeta';
 
@@ -38,7 +30,6 @@ const rawCourses = {
   cpp: cppCourse,
   cybersecurity: cybersecurityCourse,
   ethicalhacker: ethicalhackerCourse,
-  bit_core: bitCoreCourse,
   go: goCourse,
   swift: swiftCourse,
   csharp: csharpCourse,
@@ -51,13 +42,6 @@ const rawCourses = {
   operations_management: operationsManagementCourse,
   financial_accounting: financialAccountingCourse,
   database: databaseCourse,
-  gis: gisCourse,
-  mobile_computing: mobileComputingCourse,
-  ooad: ooadCourse,
-  web_app_dev: webAppDevCourse,
-  calculus: calculusCourse,
-  software_engineering: softwareEngineeringCourse,
-  oop: oopCourse,
   rust: rustCourse,
 };
 

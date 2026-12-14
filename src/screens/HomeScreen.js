@@ -1,5 +1,6 @@
 import React, { useMemo, useState, useEffect } from 'react';
 import { View, Text, Image, StyleSheet, TouchableOpacity, ScrollView, Platform, TextInput } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useProgress } from '../context/ProgressContext';
@@ -12,11 +13,11 @@ import useOverallStats from '../hooks/useOverallStats';
 
 function getBadges(completedLessons, totalLessons, overallPercent, streak) {
   const badges = [];
-  if (totalLessons > 0) badges.push({ icon: '🌱', label: 'Beginner Learner', unlocked: true });
-  if (streak >= 3) badges.push({ icon: '🔥', label: `${streak}-Day Streak`, unlocked: true });
-  if (overallPercent >= 25) badges.push({ icon: '⭐', label: 'Quarter Master', unlocked: true });
-  if (overallPercent >= 50) badges.push({ icon: '🏅', label: 'Halfway Hero', unlocked: true });
-  if (overallPercent >= 100) badges.push({ icon: '🏆', label: 'Course Complete', unlocked: true });
+  if (totalLessons > 0) badges.push({ icon: 'activity', label: 'Beginner Learner', unlocked: true });
+  if (streak >= 3) badges.push({ icon: 'zap', label: `${streak}-Day Streak`, unlocked: true });
+  if (overallPercent >= 25) badges.push({ icon: 'star', label: 'Quarter Master', unlocked: true });
+  if (overallPercent >= 50) badges.push({ icon: 'award', label: 'Halfway Hero', unlocked: true });
+  if (overallPercent >= 100) badges.push({ icon: 'check-circle', label: 'Course Complete', unlocked: true });
   return badges;
 }
 
@@ -80,7 +81,7 @@ export default function HomeScreen({ navigation }) {
             {profilePicture ? (
               <Image source={{ uri: profilePicture }} style={styles.profileImage} />
             ) : (
-              <Text style={styles.profileCircleText}>👤</Text>
+              <Feather name="user" size={22} color="#fff" />
             )}
           </TouchableOpacity>
         </View>
@@ -116,7 +117,7 @@ export default function HomeScreen({ navigation }) {
           accessibilityLabel="Resume last course"
           accessibilityRole="button"
         >
-          <Text style={styles.quickActionIcon}>▶️</Text>
+          <Feather name="play" size={22} color={theme.text} style={styles.quickActionIcon} />
           <Text style={[styles.quickActionLabel, { color: theme.text }]}>Resume</Text>
         </TouchableOpacity>
         <TouchableOpacity
@@ -129,7 +130,7 @@ export default function HomeScreen({ navigation }) {
           accessibilityLabel="Start new course"
           accessibilityRole="button"
         >
-          <Text style={styles.quickActionIcon}>➕</Text>
+          <Feather name="plus" size={22} color={theme.text} style={styles.quickActionIcon} />
           <Text style={[styles.quickActionLabel, { color: theme.text }]}>New Course</Text>
         </TouchableOpacity>
         <TouchableOpacity
@@ -138,7 +139,7 @@ export default function HomeScreen({ navigation }) {
           accessibilityLabel="View progress"
           accessibilityRole="button"
         >
-          <Text style={styles.quickActionIcon}>📊</Text>
+          <Feather name="bar-chart-2" size={22} color={theme.text} style={styles.quickActionIcon} />
           <Text style={[styles.quickActionLabel, { color: theme.text }]}>Progress</Text>
         </TouchableOpacity>
       </View>
@@ -146,7 +147,7 @@ export default function HomeScreen({ navigation }) {
       <View style={styles.coursesSection}>
         <Text style={[styles.sectionTitle, { color: theme.text }]}>Available Courses</Text>
         <View style={[styles.searchContainer, { backgroundColor: theme.surface, borderColor: theme.border }]}>
-          <Text style={styles.searchIcon}>🔍</Text>
+          <Feather name="search" size={16} color={theme.textSecondary} style={styles.searchIcon} />
           <TextInput
             style={[styles.searchInput, { color: theme.text }]}
             placeholder="Search courses..."
@@ -157,7 +158,7 @@ export default function HomeScreen({ navigation }) {
           />
           {searchQuery.length > 0 && (
             <TouchableOpacity onPress={() => setSearchQuery('')} accessibilityLabel="Clear search">
-              <Text style={[styles.clearBtn, { color: theme.textSecondary }]}>✕</Text>
+              <Feather name="x" size={16} color={theme.textSecondary} style={styles.clearBtn} />
             </TouchableOpacity>
           )}
         </View>
@@ -195,11 +196,11 @@ export default function HomeScreen({ navigation }) {
       </View>
 
       <View style={styles.section}>
-        <Text style={[styles.sectionTitle, { color: theme.text }]}>🏅 Your Badges</Text>
+        <Text style={[styles.sectionTitle, { color: theme.text }]}>Your Badges</Text>
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.badgesScroll}>
           {badges.map((badge, idx) => (
             <View key={idx} style={[styles.badgeCard, { backgroundColor: theme.surface }]}>
-              <Text style={styles.badgeIcon}>{badge.icon}</Text>
+              <Feather name={badge.icon} size={28} color={theme.text} style={styles.badgeIcon} />
               <Text style={[styles.badgeLabel, { color: theme.text }]}>{badge.label}</Text>
             </View>
           ))}
@@ -207,9 +208,9 @@ export default function HomeScreen({ navigation }) {
       </View>
 
       <View style={styles.section}>
-        <Text style={[styles.sectionTitle, { color: theme.text }]}>💬 Community</Text>
+        <Text style={[styles.sectionTitle, { color: theme.text }]}>Community</Text>
         <View style={[styles.communityCard, { backgroundColor: theme.surface }]}>
-          <Text style={styles.communityIcon}>🗣️</Text>
+          <Feather name="message-circle" size={28} color={theme.text} style={styles.communityIcon} />
           <View style={styles.communityInfo}>
             <Text style={[styles.communityTitle, { color: theme.text }]}>Discuss & Learn Together</Text>
             <Text style={[styles.communityDesc, { color: theme.textSecondary }]}>
@@ -281,9 +282,6 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
-  },
-  profileCircleText: {
-    fontSize: 22,
   },
   tagline: {
     fontSize: 15,
@@ -365,7 +363,6 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   quickActionIcon: {
-    fontSize: 22,
     marginBottom: 4,
   },
   quickActionLabel: {
@@ -385,7 +382,6 @@ const styles = StyleSheet.create({
     height: 44,
   },
   searchIcon: {
-    fontSize: 16,
     marginRight: 8,
   },
   searchInput: {
@@ -394,8 +390,6 @@ const styles = StyleSheet.create({
     paddingVertical: 0,
   },
   clearBtn: {
-    fontSize: 16,
-    fontWeight: '700',
     marginLeft: 8,
     paddingHorizontal: 4,
   },
@@ -440,7 +434,6 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   badgeIcon: {
-    fontSize: 32,
     marginBottom: 6,
   },
   badgeLabel: {
@@ -460,7 +453,6 @@ const styles = StyleSheet.create({
     shadowRadius: 4,
   },
   communityIcon: {
-    fontSize: 32,
     marginRight: 12,
   },
   communityInfo: {

@@ -1,4 +1,4 @@
-# 📚 MyLec
+# MyLec
 
 A mobile learning app built with [Expo](https://expo.dev) + React Native that teaches programming, computer science, and business through interactive lessons, code examples, and quizzes.
 
@@ -32,7 +32,7 @@ Media below shows the app in **mobile** and **web** views. (Add your own capture
 
 ## Features
 
-- **24 Courses**: Programming (Python, C++, C#, Go, Swift, VB, OOP), Web (Web Dev, Web App Dev, Next.js, React Native), Data (SQL, Database, GIS), Security (Cybersecurity, Ethical Hacker), Business (Financial Records, Financial Accounting, Operations Management), Math (Calculus), Engineering (Software Engineering, OOAD, Mobile Computing), and IT Core
+- **17 Courses**: Programming (Python, C++, C#, Go, Swift, VB), Web (Web Dev, Next.js, React Native), Data (SQL, Database), Security (Cybersecurity, Ethical Hacker), Business (Financial Records, Financial Accounting, Operations Management), and Systems (Rust)
 - **Interactive Lessons**: Step-by-step lessons with code examples and toggleable code blocks
 - **Chapter Quizzes**: Multiple-choice quizzes with instant feedback and review
 - **Progress Tracking**: Auto-saves completed lessons and quiz scores locally via AsyncStorage
@@ -48,6 +48,7 @@ Media below shows the app in **mobile** and **web** views. (Add your own capture
 
 - **Framework**: [Expo](https://expo.dev) (SDK 58) + React Native 0.88 / React 19
 - **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (file-based routing, Stack + Tabs)
+- **Icons**: [@expo/vector-icons](https://icons.expo.fyi) (monochrome Feather line icons)
 - **Storage**: AsyncStorage (local progress persistence)
 - **Build**: EAS Build
 - **PDF Generation**: expo-print
@@ -119,30 +120,25 @@ cd android/.gradlew.bat assembleDebug
 
 | Course | Icon | Chapters |
 |--------|------|----------|
-| Python | 🐍 | 7 |
-| C++ | ⚡ | 7 |
-| Introduction to Cybersecurity | 🔒 | 5 |
-| Ethical Hacker | 🛡️ | 5 |
-| BIT Core Units | 🎓 | 8 |
-| Go | 💙 | 3 |
-| Swift | 🕊️ | 3 |
-| C# | 🔷 | 3 |
-| Visual Basic | 💠 | 3 |
-| Web Development | 🌐 | 4 |
-| Web Application Development | 🌍 | 4 |
-| Database - SQL | 🗄️ | 3 |
-| Database Systems | 🗃️ | 4 |
-| GIS | 🗺️ | 4 |
-| Next.js | ▲ | 4 |
-| React Native | 📱 | 4 |
-| Calculus | ∫ | 5 |
-| Object-Oriented Programming | 🔵 | 4 |
-| Object-Oriented Analysis & Design | 📐 | 4 |
-| Software Engineering | 🧩 | 4 |
-| Mobile Computing | 📲 | 4 |
-| Financial Records | 💰 | 4 |
-| Financial Accounting | 📊 | 4 |
-| Operations Management | ⚙️ | 4 |
+| Python | `code` | 7 |
+| C++ | `cpu` | 7 |
+| Introduction to Cybersecurity | `lock` | 5 |
+| Ethical Hacker | `shield` | 5 |
+| Go | `compass` | 3 |
+| Swift | `wind` | 3 |
+| C# | `hash` | 3 |
+| Visual Basic | `monitor` | 3 |
+| Web Development | `globe` | 4 |
+| Database - SQL | `database` | 3 |
+| Database Systems | `hard-drive` | 4 |
+| Next.js | `triangle` | 4 |
+| React Native | `smartphone` | 4 |
+| Financial Records | `file-text` | 4 |
+| Financial Accounting | `bar-chart-2` | 4 |
+| Operations Management | `settings` | 4 |
+| Rust | `box` | 3 |
+
+Course icons are monochrome [Feather](https://feathericons.com) line icons; the Icon column lists the Feather icon name used in the app.
 
 ## Project Structure
 
@@ -157,7 +153,7 @@ src/
 ├── __tests__/            # Jest tests (46 tests across 10 suites)
 ├── components/           # Reusable UI components
 ├── context/              # Theme + Progress + Community providers
-├── data/                 # Course content (24 courses)
+├── data/                 # Course content (17 courses)
 ├── hooks/                # useOverallStats
 ├── navigation/           # Router adapters (useLegacyNavigation/useScreenRoute)
 ├── screens/              # Screen UI (kept presentation-focused)

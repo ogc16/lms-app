@@ -2,7 +2,7 @@ export const financialAccountingCourse = {
   id: 'financial_accounting',
   title: 'Financial Accounting (ACCA)',
   subtitle: 'ACCA-aligned financial accounting principles',
-  icon: '📊',
+  icon: 'bar-chart-2',
   color: '#0D47A1',
   bgColor: '#E3F2FD',
   description: 'This ACCA-aligned course covers the principles and practices of financial accounting, from the conceptual framework to the preparation and interpretation of financial statements in accordance with IFRS.',

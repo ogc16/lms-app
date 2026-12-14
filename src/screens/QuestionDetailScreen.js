@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, StyleSheet, ScrollView, TouchableOpacity, Alert } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useTheme } from '../context/ThemeContext';
 import { useProgress } from '../context/ProgressContext';
@@ -87,7 +88,7 @@ export default function QuestionDetailScreen({ route }) {
 
       {submitted && (
         <View style={[styles.successCard, { backgroundColor: '#E8F5E9' }]}>
-          <Text style={styles.successIcon}>✅</Text>
+          <Feather name="check-circle" size={18} color="#27AE60" style={styles.successIcon} />
           <Text style={styles.successText}>Reply posted successfully!</Text>
         </View>
       )}
@@ -212,7 +213,6 @@ const styles = StyleSheet.create({
     padding: 12,
   },
   successIcon: {
-    fontSize: 18,
     marginRight: 8,
   },
   successText: {

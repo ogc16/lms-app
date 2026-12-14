@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useTheme } from '../context/ThemeContext';
 
@@ -13,7 +14,7 @@ export default function LessonListItem({ lesson, completed, onPress }) {
       accessibilityLabel={`${completed ? 'Completed' : 'Start'} lesson: ${lesson.title}`}
       accessibilityRole="button"
     >
-      <Text style={styles.status} accessibilityRole="image">{completed ? '✅' : '📖'}</Text>
+      <Feather name={completed ? 'check-circle' : 'book-open'} size={16} color={completed ? '#27AE60' : theme.textSecondary} style={styles.status} />
       <Text style={[styles.title, { color: theme.text }, completed && { color: theme.textSecondary }]}>
         {lesson.title}
       </Text>
@@ -31,7 +32,6 @@ const styles = StyleSheet.create({
     borderBottomWidth: 1,
   },
   status: {
-    fontSize: 16,
     marginRight: 12,
   },
   title: {

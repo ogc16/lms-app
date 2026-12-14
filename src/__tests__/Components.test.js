@@ -18,7 +18,7 @@ const mockCourse = {
   id: 'test',
   title: 'Test Course',
   subtitle: 'Test Subtitle',
-  icon: '📘',
+  icon: 'book',
   color: '#3498db',
   bgColor: '#ebf5fb',
   description: 'A test course',

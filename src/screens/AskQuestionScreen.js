@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, TextInput, StyleSheet, ScrollView, TouchableOpacity, Alert } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useTheme } from '../context/ThemeContext';
 import { useProgress } from '../context/ProgressContext';
@@ -38,7 +39,7 @@ export default function AskQuestionScreen({ navigation }) {
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
       <View style={[styles.header, { backgroundColor: theme.headerBg }]}>
-        <Text style={[styles.headerTitle, { color: theme.headerText }]}>💬 Community Q&A</Text>
+        <Text style={[styles.headerTitle, { color: theme.headerText }]}>Community Q&A</Text>
         <Text style={[styles.headerSubtitle, { color: theme.textSecondary }]}>Ask questions, help others, learn together</Text>
       </View>
 
@@ -66,7 +67,7 @@ export default function AskQuestionScreen({ navigation }) {
 
       {submitted && (
         <View style={[styles.successCard, { backgroundColor: '#E8F5E9' }]}>
-          <Text style={styles.successIcon}>✅</Text>
+          <Feather name="check-circle" size={20} color="#27AE60" style={styles.successIcon} />
           <Text style={styles.successText}>Your question was posted! Check back for answers.</Text>
         </View>
       )}
@@ -167,7 +168,6 @@ const styles = StyleSheet.create({
     padding: 14,
   },
   successIcon: {
-    fontSize: 20,
     marginRight: 10,
   },
   successText: {

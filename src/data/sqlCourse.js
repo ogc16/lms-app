@@ -2,7 +2,7 @@ export const sqlCourse = {
   id: 'sql',
   title: 'Database - SQL',
   subtitle: 'Query and manage data',
-  icon: '🗄️',
+  icon: 'database',
   color: '#336791',
   bgColor: '#E3F2FD',
   description: 'SQL (Structured Query Language) is the standard language for managing relational databases. This course covers querying, creating tables, joins, aggregation, and database design principles.',

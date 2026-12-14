@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, ScrollView } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useProgress } from '../context/ProgressContext';
 import { useTheme } from '../context/ThemeContext';
@@ -128,9 +129,7 @@ export default function QuizScreen({ route, navigation }) {
     return (
       <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
         <View style={styles.resultsContainer}>
-          <Text style={styles.resultsIcon}>
-            {score === totalQuestions ? '🏆' : score >= totalQuestions / 2 ? '👏' : '💪'}
-          </Text>
+          <Feather name={score === totalQuestions ? 'award' : score >= totalQuestions / 2 ? 'smile' : 'activity'} size={56} color={theme.text} style={styles.resultsIcon} />
           <Text style={[styles.resultsTitle, { color: theme.text }]}>Quiz Complete!</Text>
           <Text style={styles.scoreText}>
             {score} / {totalQuestions}
@@ -152,13 +151,13 @@ export default function QuizScreen({ route, navigation }) {
               const best = getQuizScore(courseId, chapterId);
               return (
                 <View style={[styles.attemptsCard, { backgroundColor: theme.surface }]}>
-                  <Text style={[styles.attemptsTitle, { color: theme.text }]}>📋 Attempt History</Text>
+                  <Text style={[styles.attemptsTitle, { color: theme.text }]}>Attempt History</Text>
                   <Text style={[styles.attemptsBest, { color: theme.text }]}>
                     Best: {best ? `${best.score}/${best.total}` : 'N/A'} ({attempts.length} attempt{attempts.length > 1 ? 's' : ''})
                   </Text>
                   {attempts.map((a, i) => (
                     <Text key={i} style={[styles.attemptRow, { color: theme.textSecondary }]}>
-                      Attempt {i + 1}: {a.score}/{a.total} {a.passed ? '✅' : '❌'} — {new Date(a.date).toLocaleDateString()}
+                      Attempt {i + 1}: {a.score}/{a.total} {a.passed ? '✓' : '✗'} — {new Date(a.date).toLocaleDateString()}
                     </Text>
                   ))}
                 </View>
@@ -175,7 +174,7 @@ export default function QuizScreen({ route, navigation }) {
               return (
                 <View key={q.question} style={[styles.reviewItem, { backgroundColor: theme.surface }]}>
                   <Text style={styles.reviewIndicator}>
-                    {isCorrect ? '✅' : '❌'}
+                    {isCorrect ? '✓' : '✗'}
                   </Text>
                   <View style={styles.reviewContent}>
                     <Text style={[styles.reviewQuestion, { color: theme.text }]}>{q.question}</Text>
@@ -195,7 +194,8 @@ export default function QuizScreen({ route, navigation }) {
 
           <View style={styles.resultsActions}>
             <TouchableOpacity style={styles.retryButton} onPress={handleRetry} accessibilityLabel="Retry quiz" accessibilityRole="button">
-              <Text style={styles.retryButtonText}>🔄 Retry Quiz</Text>
+              <Feather name="rotate-ccw" size={16} color="#4A90D9" />
+              <Text style={styles.retryButtonText}>Retry Quiz</Text>
             </TouchableOpacity>
             <TouchableOpacity
               style={styles.doneButton}
@@ -408,7 +408,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   resultsIcon: {
-    fontSize: 64,
     marginBottom: 12,
   },
   resultsTitle: {
@@ -504,6 +503,9 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 16,
     alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'center',
+    gap: 8,
     borderWidth: 2,
     borderColor: '#4A90D9',
   },

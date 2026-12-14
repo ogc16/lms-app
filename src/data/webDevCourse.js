@@ -2,7 +2,7 @@ export const webDevCourse = {
   id: 'web_dev',
   title: 'Web Development',
   subtitle: 'HTML, CSS, JavaScript & React',
-  icon: '🌐',
+  icon: 'globe',
   color: '#E44D26',
   bgColor: '#FFF3E0',
   description: 'Web development is the art of building websites and web applications. This course covers HTML for structure, CSS for styling, JavaScript for interactivity, and React for modern UI development.',

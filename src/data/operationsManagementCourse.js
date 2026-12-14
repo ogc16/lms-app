@@ -2,7 +2,7 @@ export const operationsManagementCourse = {
   id: 'operations_management',
   title: 'Operations Management',
   subtitle: 'Optimize business operations and processes',
-  icon: '⚙️',
+  icon: 'settings',
   color: '#E65100',
   bgColor: '#FFF3E0',
   description: 'Operations Management focuses on designing, overseeing, and controlling the production process and business operations to create goods and services efficiently and effectively.',

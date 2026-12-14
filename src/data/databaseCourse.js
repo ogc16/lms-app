@@ -2,7 +2,7 @@ export const databaseCourse = {
   id: 'database',
   title: 'Database Management Systems',
   subtitle: 'ICS 2206 \u2014 Database Management Systems',
-  icon: '\uD83D\uDCC4',
+  icon: 'hard-drive',
   color: '#3498db',
   bgColor: '#EBF5FB',
   description: 'Comprehensive study of database management systems covering DBMS concepts, relational models, SQL, normalization, and implementation.',

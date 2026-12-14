@@ -2,7 +2,7 @@ export const goCourse = {
   id: 'go',
   title: 'Go',
   subtitle: 'Build with Go',
-  icon: '💙',
+  icon: 'compass',
   color: '#00ADD8',
   bgColor: '#E0F7FA',
   description: 'Go is a statically typed, compiled programming language designed at Google for building efficient, scalable software. It combines the performance of C with the simplicity of Python.',

@@ -2,7 +2,7 @@ export const swiftCourse = {
   id: 'swift',
   title: 'Swift',
   subtitle: 'Build for Apple platforms',
-  icon: '🕊️',
+  icon: 'wind',
   color: '#F05138',
   bgColor: '#FFF3F0',
   description: 'Swift is a powerful and intuitive programming language for iOS, macOS, watchOS, and tvOS. It is designed to be safe, fast, and expressive with modern language features.',

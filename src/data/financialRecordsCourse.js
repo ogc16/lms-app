@@ -2,7 +2,7 @@ export const financialRecordsCourse = {
   id: 'financial_records',
   title: 'Financial Records',
   subtitle: 'Master bookkeeping and record keeping',
-  icon: '📒',
+  icon: 'file-text',
   color: '#1B5E20',
   bgColor: '#E8F5E9',
   description: 'Financial records form the backbone of any business accounting system. Learn how to properly record, classify, and summarize financial transactions using standard bookkeeping practices.',

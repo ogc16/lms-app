@@ -23,12 +23,6 @@ export const coursesMeta = {
     prerequisites: 'Networking fundamentals, Linux basics, programming experience',
     instructor: 'Bruce Schneier',
   },
-  bit_core: {
-    difficulty: 'Intermediate',
-    duration: '8 hours',
-    prerequisites: 'Basic computer literacy, introductory programming',
-    instructor: 'Tim Berners-Lee',
-  },
   go: {
     difficulty: 'Beginner',
     duration: '5 hours',
@@ -100,48 +94,6 @@ export const coursesMeta = {
     duration: '5 hours',
     prerequisites: 'Basic computer literacy',
     instructor: 'Edgar F. Codd',
-  },
-  gis: {
-    difficulty: 'Intermediate',
-    duration: '7 hours',
-    prerequisites: 'Basic geography knowledge, computer literacy',
-    instructor: 'Roger Tomlinson',
-  },
-  mobile_computing: {
-    difficulty: 'Intermediate',
-    duration: '8 hours',
-    prerequisites: 'Programming fundamentals, basic networking concepts',
-    instructor: 'Mark Weiser',
-  },
-  ooad: {
-    difficulty: 'Intermediate',
-    duration: '6 hours',
-    prerequisites: 'Object-oriented programming concepts',
-    instructor: 'Grady Booch',
-  },
-  web_app_dev: {
-    difficulty: 'Intermediate',
-    duration: '8 hours',
-    prerequisites: 'HTML, CSS, JavaScript basics',
-    instructor: 'Brendan Eich',
-  },
-  calculus: {
-    difficulty: 'Advanced',
-    duration: '10 hours',
-    prerequisites: 'High school algebra and trigonometry',
-    instructor: 'Isaac Newton',
-  },
-  software_engineering: {
-    difficulty: 'Intermediate',
-    duration: '8 hours',
-    prerequisites: 'Programming experience, basic project management concepts',
-    instructor: 'Fred Brooks',
-  },
-  oop: {
-    difficulty: 'Beginner',
-    duration: '6 hours',
-    prerequisites: 'Basic programming knowledge (variables, functions, loops)',
-    instructor: 'Alan Kay',
   },
   rust: {
     difficulty: 'Advanced',

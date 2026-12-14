@@ -2,7 +2,7 @@ export const csharpCourse = {
   id: 'csharp',
   title: 'C#',
   subtitle: 'Build .NET applications',
-  icon: '🔷',
+  icon: 'hash',
   color: '#9B4F96',
   bgColor: '#F3E5F5',
   description: 'C# is a modern, object-oriented programming language developed by Microsoft for building Windows applications, games with Unity, web services with ASP.NET, and enterprise software.',

@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, TouchableOpacity } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 
 export default class ErrorBoundary extends React.Component {
@@ -20,7 +21,7 @@ export default class ErrorBoundary extends React.Component {
     if (this.state.hasError) {
       return (
         <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24, backgroundColor: '#F5F7FA' }}>
-          <Text style={{ fontSize: 48, marginBottom: 16 }}>⚠️</Text>
+          <Feather name="alert-triangle" size={48} color="#E67E22" style={{ marginBottom: 16 }} />
           <Text style={{ fontSize: 20, fontWeight: '700', color: '#2C3E50', marginBottom: 8 }}>Something went wrong</Text>
           <Text style={{ fontSize: 14, color: '#95A5A6', textAlign: 'center', marginBottom: 24 }}>
             An unexpected error occurred. Please restart the app.

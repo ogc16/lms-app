@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { View, Text, Image, StyleSheet, ScrollView, TouchableOpacity, ActivityIndicator, Platform, useWindowDimensions } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import * as Print from 'expo-print';
 import * as Sharing from 'expo-sharing';
@@ -251,7 +252,7 @@ export default function CertificateScreen({ route, navigation }) {
   if (!completed) {
     return (
       <View style={[styles.centerContainer, { backgroundColor: theme.background }]}>
-        <Text style={[styles.lockIcon, { fontSize: s(48) }]}>🔒</Text>
+        <Feather name="lock" size={s(48)} color={theme.text} style={styles.lockIcon} />
         <Text style={[styles.centerText, { color: theme.text, fontSize: s(20) }]}>Course not yet completed</Text>
         <Text style={[styles.centerSubtext, { color: theme.textSecondary, fontSize: s(14), lineHeight: s(20) }]}>
           Complete all lessons and quizzes to unlock your certificate
@@ -481,7 +482,6 @@ const styles = StyleSheet.create({
     marginBottom: 24,
   },
   lockIcon: {
-    fontSize: 48,
     marginBottom: 16,
   },
   backButton: {

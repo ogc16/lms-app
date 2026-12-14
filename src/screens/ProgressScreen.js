@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useProgress } from '../context/ProgressContext';
 import { useTheme } from '../context/ThemeContext';
@@ -16,7 +17,7 @@ export default function ProgressScreen({ navigation }) {
   return (
     <ScrollView style={[styles.container, { backgroundColor: theme.background }]}>
       <View style={[styles.header, { backgroundColor: theme.headerBg }]}>
-        <Text style={[styles.headerTitle, { color: theme.headerText }]}>📊 Your Progress</Text>
+        <Text style={[styles.headerTitle, { color: theme.headerText }]}>Your Progress</Text>
         <Text style={[styles.headerSubtitle, { color: theme.textSecondary }]}>Track your learning journey</Text>
       </View>
 
@@ -45,7 +46,7 @@ export default function ProgressScreen({ navigation }) {
       </View>
 
       <View style={[styles.streakCard, { backgroundColor: isDark ? '#2C2416' : '#FFF8E1' }]}>
-        <Text style={styles.streakIcon}>🔥</Text>
+        <Feather name="zap" size={28} color={theme.text} style={styles.streakIcon} />
         <View style={styles.streakInfo}>
           <Text style={[styles.streakText, { color: theme.text }]}>Learning Streak</Text>
           <Text style={[styles.streakSubtext, { color: theme.textSecondary }]}>
@@ -92,7 +93,10 @@ export default function ProgressScreen({ navigation }) {
       })}
 
       <TouchableOpacity style={[styles.resetButton, { backgroundColor: theme.surface }]} onPress={resetProgress} accessibilityLabel="Reset all progress" accessibilityRole="button">
-        <Text style={styles.resetButtonText}>🔄 Reset All Progress</Text>
+        <View style={styles.resetContent}>
+          <Feather name="rotate-ccw" size={16} color="#E74C3C" />
+          <Text style={styles.resetButtonText}>Reset All Progress</Text>
+        </View>
       </TouchableOpacity>
     </ScrollView>
   );
@@ -186,7 +190,6 @@ const styles = StyleSheet.create({
     borderLeftColor: '#F39C12',
   },
   streakIcon: {
-    fontSize: 32,
     marginRight: 16,
   },
   streakInfo: {
@@ -255,6 +258,11 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: '#E74C3C',
     alignItems: 'center',
+  },
+  resetContent: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 8,
   },
   resetButtonText: {
     color: '#E74C3C',

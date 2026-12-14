@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, Platform } from 'react-native';
+import { Feather } from '@expo/vector-icons';
 import PropTypes from 'prop-types';
 import { useTheme } from '../context/ThemeContext';
 import ProgressBar from './ProgressBar';
@@ -18,7 +19,7 @@ export default function CourseCard({ course, progress, onPress, style, variant }
         android_ripple={{ color: 'rgba(0,0,0,0.1)', borderless: false }}
       >
         <View style={styles.compactHeader}>
-          <Text style={styles.compactIcon} accessibilityRole="image">{course.icon}</Text>
+          <Feather name={course.icon || 'book'} size={24} color={theme.text} style={styles.compactIcon} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" />
           <View style={styles.compactInfo}>
             <Text style={[styles.compactName, { color: theme.text }]}>{course.title}</Text>
             <ProgressBar progress={safeProgress} color={course.color} backgroundColor={course.bgColor} height={Platform.OS === 'android' ? 8 : 6} />
@@ -39,7 +40,7 @@ export default function CourseCard({ course, progress, onPress, style, variant }
       android_ripple={{ color: 'rgba(0,0,0,0.1)', borderless: false }}
     >
       <View style={styles.header}>
-        <Text style={styles.icon} accessibilityRole="image">{course.icon}</Text>
+        <Feather name={course.icon || 'book'} size={32} color={theme.text} style={styles.icon} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" />
         <View style={styles.info}>
           <Text style={[styles.title, { color: theme.text }]}>{course.title}</Text>
           <Text style={[styles.subtitle, { color: theme.textSecondary }]}>{course.subtitle}</Text>
@@ -69,7 +70,6 @@ const styles = StyleSheet.create({
     marginBottom: 10,
   },
   icon: {
-    fontSize: 36,
     marginRight: 14,
   },
   info: {
@@ -103,7 +103,6 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   compactIcon: {
-    fontSize: 26,
     marginRight: 10,
   },
   compactInfo: {

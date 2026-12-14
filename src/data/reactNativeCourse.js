@@ -2,7 +2,7 @@ export const reactNativeCourse = {
   id: 'react_native',
   title: 'React Native',
   subtitle: 'Build mobile apps with React',
-  icon: '📱',
+  icon: 'smartphone',
   color: '#61DAFB',
   bgColor: '#E3F2FD',
   description: 'React Native lets you build native mobile apps for iOS and Android using React. You write JavaScript components that render to native platform UI elements, not web views.',
